@@ -10,7 +10,7 @@ A **Masinamágus** (a továbbiakban: Adatkezelő) kiemelt figyelmet fordít az �
 - **Székhely:** 2655 Kétbodony, Rákóczi út 36.
 - **Adószám:** [Az Ön adószáma]
 - **E-mail:** info@masinamagus.hu
-- **Telefonszám:** +36 70 303 1020
+- **Telefonszám:** +36 20 246 8226
 
 ## 2. A kezelt adatok köre és az adatkezelés célja
 Az Adatkezelő a szolgáltatás nyújtása során az alábbi adatcsoportokat kezeli:
@@ -55,7 +55,7 @@ Az Adatkezelő a szolgáltatás nyújtása során az alábbi adatcsoportokat kez
 - **8.2.** A weboldal betűtípusai a tárhelyen, saját kiszolgálásról töltődnek be; külső betűtípus-szolgáltatás (pl. Google Fonts) igénybevételére nem kerül sor, így a betűtípusok betöltése során harmadik féllel nem történik kommunikáció.
 - **8.3.** A weboldal tárhelyszolgáltatója a GitHub, Inc. (88 Colin P Kelly Jr St, San Francisco, CA 94107, USA); a tárhelyszolgáltatás során a szervernaplók (pl. IP-cím, lekérés ideje) kezelése történhet. A tárhelyszolgáltató adatfeldolgozónak minősül.
 - **8.4.** A weboldalon található „Kapcsolat” és „Hírlevél” űrlapok a látogató levelezőprogramján keresztül, e-mail útján juttatják el az adatokat az Adatkezelőhöz; az adatkezelés ezt követően a jelen tájékoztató szerint történik. Az űrlapok adatait a weboldal nem tárolja és nem továbbítja automatikusan.
-- **8.5.** A blogbejegyzéseknél és a hírlevélben megjelenített illusztrációs képek az Unsplash, Inc. (400 McGill St, 5th Floor, Montreal, QC H2Y 2G1, Kanada) képszolgáltatásáról töltődnek be; a képek betöltése során a látogató IP-címe az Unsplash szervereivel kommunikálhat (adattovábbítás az EGT-n kívülre). Az Unsplash felhasználási feltételei: https://unsplash.com/license.
+- **8.5.** A weboldal illusztrációs képei nem külső képszolgáltató szerveréről töltődnek be, így ennek során a látogató adatait harmadik fél nem kapja meg.
 
 - **8.6.** A hozzájárulás kezelése: az oldal első megjelenésekor egy tájékoztató sáv jelenik meg, amelyen a látogató választ az „Elfogadom” (teljes körű, analitikai sütiket is tartalmazó) és a „Csak a szükségeseket” (kizárólag a működéshez szükséges) lehetőségek között. A választás a böngésző helyi tárolójában, `mm-cookie-consent` kulcs alatt kerül mentésre; a hozzájárulás bármikor visszavonható a lábléc „Süti beállítások” gombjával, vagy a böngésző tárolt adatainak törlésével.
 - **8.7.** A Google Analytics 4 által használt sütik: `_ga` (azonosító, 2 év), `_ga_<azonosító>` (munkamenet-állapot, 2 év). Ezen sütik kizárólag az „Elfogadom” választás után töltődnek be; a beállítás az IP-cím anonimizálását tartalmazza.

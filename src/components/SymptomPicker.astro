@@ -1,0 +1,269 @@
+---
+/**
+ * Tünetválasztó — „Mi a baja az autójának?”
+ * Tünet kiválasztása → valószínű terület, első lépés, hívás / ajánlatkérés a tünettel.
+ * Sima JS (nincs React), minden szöveg az l10n-ből (symptoms.*), AGENTS.md.
+ */
+import Screws from './Screws.astro';
+import Icon from './Icon.astro';
+import { t } from '../lib/l10n';
+import { symptoms } from '../data/symptoms';
+import { contact, smsHref } from '../data/contact';
+
+interface Props {
+  /** Címszint a szekciófejhez (főoldalon h2) */
+  headingLevel?: 'h2' | 'h3';
+}
+const { headingLevel = 'h2' } = Astro.props;
+const Heading = headingLevel;
+
+const items = symptoms.map((s) => ({
+  ...s,
+  label: t(`symptoms.items.${s.id}.label`),
+  explain: t(`symptoms.items.${s.id}.explain`),
+  action: t(`symptoms.items.${s.id}.action`),
+  area: t(s.areaKey),
+  sms: smsHref(t('symptoms.sms_body').replace('{symptom}', t(`symptoms.items.${s.id}.label`))),
+}));
+---
+
+<div class="symptom" data-symptom-picker>
+  <div class="section__head">
+    <Heading>
+      {t('symptoms.title_a')}{' '}
+      <span class="symptom__mark">{t('symptoms.title_mark')}</span>
+    </Heading>
+    <p class="symptom__lead">{t('symptoms.lead')}</p>
+  </div>
+
+  <div class="symptom__grid">
+    <fieldset class="symptom__choices">
+      <legend class="visually-hidden">{t('symptoms.legend')}</legend>
+      {
+        items.map((it) => (
+          <label class="symptom__chip">
+            <input type="radio" name="symptom" value={it.id} />
+            <span>{it.label}</span>
+          </label>
+        ))
+      }
+    </fieldset>
+
+    <div class="symptom__results" aria-live="polite">
+      {
+        items.map((it) => (
+          <div class="plate plate--blue symptom__result" data-result={it.id} hidden>
+            <Screws />
+            <p class="plate__label symptom__k">{t('symptoms.area_label')}</p>
+            <h3 class="symptom__area">{it.area}</h3>
+            <p class="symptom__explain">{it.explain}</p>
+            <p class="plate__label symptom__k">{t('symptoms.action_label')}</p>
+            <p class="symptom__action">{it.action}</p>
+            <div class="cta-actions cta-actions--start symptom__cta">
+              <a class="btn btn--primary" href={contact.telHref}>
+                <Icon name="phone" size={20} />
+                {t('cta.call')}
+              </a>
+              <a class="btn btn--secondary" href={`/kapcsolat?tunet=${it.id}`}>
+                {t('symptoms.quote')}
+              </a>
+              <a class="btn btn--secondary" href={it.sms} data-sms>
+                {t('symptoms.sms')}
+              </a>
+            </div>
+            <a class="symptom__more" href={it.href}>
+              {t('symptoms.more')}
+              <Icon name="arrow-right" size={16} />
+            </a>
+          </div>
+        ))
+      }
+      <div class="plate plate--cream symptom__placeholder" data-result-empty>
+        <Screws />
+        <Icon name="activity" size={30} />
+        <p>{t('symptoms.lead')}</p>
+      </div>
+    </div>
+  </div>
+  <p class="symptom__disclaimer wall-note">{t('symptoms.disclaimer')}</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-symptom-picker]').forEach((root) => {
+    const results = root.querySelectorAll<HTMLElement>('[data-result]');
+    const empty = root.querySelector<HTMLElement>('[data-result-empty]');
+    const narrow = window.matchMedia('(max-width: 900px)');
+
+    root.querySelectorAll<HTMLAnchorElement>('a[data-sms]').forEach((a) => {
+      a.addEventListener('click', () => {
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        w.gtag?.('event', 'sms_click', {});
+      });
+    });
+
+    root.querySelectorAll<HTMLInputElement>('input[name="symptom"]').forEach((input) => {
+      input.addEventListener('change', () => {
+        let shown: HTMLElement | null = null;
+        results.forEach((r) => {
+          const match = r.dataset.result === input.value;
+          r.hidden = !match;
+          if (match) shown = r;
+        });
+        if (empty) empty.hidden = true;
+        // Mobilon az eredmény a lista alatt van: odagörgetünk.
+        if (shown && narrow.matches) {
+          (shown as HTMLElement).scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        w.gtag?.('event', 'symptom_select', { symptom: input.value });
+      });
+    });
+  });
+</script>
+
+<style>
+  .symptom__mark {
+    color: var(--brass);
+  }
+  .symptom__lead {
+    color: var(--parchment);
+    max-width: 62ch;
+    font-size: clamp(17px, 1.5vw, 20px);
+  }
+  .symptom__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: clamp(18px, 2.6vw, 34px);
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .symptom__grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  .symptom__choices {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+  .symptom__chip {
+    position: relative;
+    display: block;
+    cursor: pointer;
+  }
+  .symptom__chip input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    margin: 0;
+    cursor: pointer;
+  }
+  .symptom__chip span {
+    display: block;
+    padding: 14px 18px 14px 46px;
+    border: 2px solid rgba(201, 191, 164, 0.4);
+    border-radius: 10px;
+    color: var(--on-dark);
+    font-size: 17px;
+    line-height: 1.35;
+    position: relative;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .symptom__chip span::before {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    width: 16px;
+    height: 16px;
+    margin-top: -8px;
+    border-radius: 50%;
+    border: 2px solid var(--parchment);
+  }
+  .symptom__chip:hover span {
+    border-color: var(--brass);
+  }
+  .symptom__chip input:focus-visible + span {
+    outline: 3px solid var(--brass);
+    outline-offset: 2px;
+  }
+  .symptom__chip input:checked + span {
+    background: var(--cream);
+    color: var(--cast);
+    border-color: var(--oxblood);
+    font-weight: 600;
+  }
+  .symptom__chip input:checked + span::before {
+    border-color: var(--oxblood);
+    background: radial-gradient(circle, var(--oxblood) 0 4px, transparent 5px);
+  }
+
+  .symptom__results {
+    position: sticky;
+    top: 20px;
+    scroll-margin-top: 16px;
+  }
+  .symptom__result {
+    scroll-margin-top: 16px;
+  }
+  .symptom__k {
+    margin: 0 0 6px;
+    color: var(--brass);
+  }
+  .symptom__area {
+    margin: 0 0 12px;
+    font-size: clamp(22px, 2.2vw, 30px);
+  }
+  .symptom__explain,
+  .symptom__action {
+    margin: 0 0 18px;
+    color: rgba(239, 234, 216, 0.9);
+  }
+  .symptom__cta {
+    margin-top: 8px;
+  }
+  .symptom__more {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 18px;
+    color: var(--parchment);
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 14px;
+  }
+  .symptom__more:hover {
+    color: var(--brass);
+  }
+  .symptom__placeholder {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+  .symptom__placeholder :global(.icon) {
+    color: var(--oxblood);
+    flex: none;
+  }
+  .symptom__placeholder p {
+    margin: 0;
+    color: var(--cast-2);
+  }
+  .symptom__placeholder[hidden] {
+    display: none;
+  }
+  @media (max-width: 900px) {
+    .symptom__results {
+      position: static;
+    }
+    .symptom__placeholder {
+      display: none;
+    }
+  }
+  .symptom__disclaimer {
+    margin-top: 18px;
+  }
+</style>

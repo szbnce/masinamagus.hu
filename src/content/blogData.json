@@ -1,8 +1,8 @@
 [
     {
         "slug": "mi-az-a-checksum",
-        "title": "Mi az a Checksum, és miért öli meg a motorvezérlőt a helytelen számítás?",
-        "description": "Fedezze fel, hogyan működik a motorvezérlő (ECU) belső matematikai ellenőrző mechanizmusa, és miért végzetes, ha egy 'parkolós tuner' nem ért a programozáshoz.",
+        "title": "Mi az a Checksum, és miért tehet tönkre egy motorvezérlőt a helytelen számítás?",
+        "description": "Fedezze fel, hogyan működik a motorvezérlő (ECU) belső matematikai ellenőrző mechanizmusa, és miért végzetes, ha a szoftverírásnál nem számolják újra.",
         "category": "Tudástár",
         "tags": [
             "Hex-kód",
@@ -16,8 +16,8 @@
     },
     {
         "slug": "dpf-regeneralas-szoftveres-kikapcsolasa",
-        "title": "A DPF Regenerálás Folyamata és Szoftveres Kikapcsolása",
-        "description": "Részletes útmutató a DPF regenerálási problémákról és a szakszerű szoftveres megoldásról zárt pályás használatra.",
+        "title": "A DPF regenerálás folyamata, és mikor jön szóba a javítás vagy a csere",
+        "description": "A DPF regenerálási problémáinak okai, a hibafeltárás menete és a szabályos javítási lehetőségek. Szoftveres módosítás kizárólag zárt pályás, közúton nem használható járműre.",
         "category": "Mágus Műhely",
         "tags": [
             "DPF",
@@ -30,8 +30,8 @@
     },
     {
         "slug": "adblue-visszaszamlalo-mit-jelent",
-        "title": "AdBlue visszaszámláló: mit jelent, és mi a valódi megoldás?",
-        "description": "Miért kezd el visszaszámolni az AdBlue-rendszer, mi történik, ha lejár, és milyen sorrendben érdemes végigmenni a hibák feltárásán – mérnöki szemmel.",
+        "title": "AdBlue visszaszámláló: mit jelent, és mi a szabályos megoldás?",
+        "description": "Miért kezd el visszaszámolni az AdBlue-rendszer, mi történik, ha lejár, és milyen sorrendben érdemes végigmenni a hibák feltárásán.",
         "category": "Mágus Műhely",
         "tags": [
             "AdBlue",
@@ -45,8 +45,8 @@
     },
     {
         "slug": "chiptuning-vagy-tuningbox",
-        "title": "Chiptuning vagy tuningbox? – ne tévesszen meg a doboz",
-        "description": "Mi a különbség a tuningbox és a valódi ECU-szoftveres chiptuning között, melyik mit csinál a motorvezérlővel, és milyen kérdésekkel szűrje ki a silány megoldásokat.",
+        "title": "Chiptuning vagy tuningbox? – mi a különbség",
+        "description": "Mi a különbség a tuningbox és a valódi ECU-szoftveres chiptuning között, melyik mit csinál a motorvezérlővel, és milyen kérdéseket érdemes feltenni az ajánlatkérésnél.",
         "category": "Tudástár",
         "tags": [
             "Chiptuning",

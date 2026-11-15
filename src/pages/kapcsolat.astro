@@ -5,6 +5,19 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Screws from '../components/Screws.astro';
 import Icon from '../components/Icon.astro';
 import { t } from '../lib/l10n';
+import { contact } from '../data/contact';
+import { WEB3FORMS_ACCESS_KEY } from '../data/integrations';
+import { symptoms } from '../data/symptoms';
+import FirstVisit from '../components/FirstVisit.astro';
+import RouteFinder from '../components/RouteFinder.astro';
+
+// ?tunet=<id> → az üzenet előtöltése a tünetválasztóból érkezőknek
+const symptomLabels = JSON.stringify(
+  Object.fromEntries(symptoms.map((s) => [s.id, t(`symptoms.items.${s.id}.label`)]))
+);
+
+// Van-e közvetlen űrlapküldés (Web3Forms), vagy marad a mailto-tartalék.
+const directSend = WEB3FORMS_ACCESS_KEY !== '';
 ---
 
 <BaseLayout title={t('page.contact.title')} description={t('contact.lead')}>
@@ -23,7 +36,7 @@ import { t } from '../lib/l10n';
         <Icon name="phone" size={28} />
         <h2>{t('contact.phone_label')}</h2>
         <p class="contact-info__value mono">
-          <a href="tel:+36703031020">{t('footer.phone')}</a>
+          <a href={contact.telHref}>{t('footer.phone')}</a>
         </p>
       </div>
       <div class="plate plate--blue">
@@ -31,7 +44,7 @@ import { t } from '../lib/l10n';
         <Icon name="mail" size={28} />
         <h2>{t('contact.email_label')}</h2>
         <p class="contact-info__value">
-          <a href="mailto:info@masinamagus.hu">{t('footer.email')}</a>
+          <a href={contact.mailtoHref}>{t('footer.email')}</a>
         </p>
       </div>
       <div class="plate plate--blue">
@@ -39,6 +52,8 @@ import { t } from '../lib/l10n';
         <Icon name="pin" size={28} />
         <h2>{t('contact.address_label')}</h2>
         <p class="contact-info__value">{t('contact.address')}</p>
+        <p class="contact-info__note">{t('contact.region')}</p>
+        <p class="contact-info__note">{t('workshop.only')}</p>
       </div>
     </div>
 
@@ -48,13 +63,16 @@ import { t } from '../lib/l10n';
         id="quote-form"
         class="quote-form"
         data-subject={t('contact.form.mail_subject')}
-        data-mailto="info@masinamagus.hu"
+        data-mailto={contact.email}
         data-default-car={t('contact.form.mail_default_car')}
         data-mail-name={t('contact.form.mail_name')}
         data-mail-phone={t('contact.form.mail_phone')}
         data-mail-car={t('contact.form.mail_car')}
         data-mail-date={t('contact.form.mail_date')}
         data-mail-no-data={t('contact.form.mail_no_data')}
+        data-sending={t('contact.form.sending')}
+        data-symptoms={symptomLabels}
+        data-symptom-prefix={t('contact.form.symptom_prefix')}
         novalidate
       >
         <div class="quote-form__field">
@@ -92,18 +110,21 @@ import { t } from '../lib/l10n';
           <label for="q-message">{t('contact.form.message')}</label>
           <textarea id="q-message" name="message" rows="5"></textarea>
         </div>
+        <!-- Spam-csapda: embernek láthatatlan, botok kitöltik -->
+        <input class="quote-form__trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <button class="btn btn--primary" type="submit">{t('contact.form.submit')}</button>
-        <p class="quote-form__note">{t('contact.form.note')}</p>
+        <p class="quote-form__error" id="quote-error" role="alert" hidden>{t('contact.form.error_send')}</p>
+        <p class="quote-form__note">{directSend ? t('contact.form.note_direct') : t('contact.form.note')}</p>
       </form>
 
       <div id="quote-sent" class="quote-sent" hidden>
         <Icon name="check" size={36} />
-        <h2>{t('contact.form.sent_title')}</h2>
-        <p>{t('contact.form.sent_body')}</p>
-        <p class="quote-sent__fallback">
+        <h2>{directSend ? t('contact.form.sent_ok_title') : t('contact.form.sent_title')}</h2>
+        <p>{directSend ? t('contact.form.sent_ok_body') : t('contact.form.sent_body')}</p>
+        <p class="quote-sent__fallback" hidden={directSend}>
           {t('contact.form.sent_fallback')}
-          <a class="mono" href="tel:+36703031020">{t('footer.phone')}</a>
-          <a href="mailto:info@masinamagus.hu">{t('footer.email')}</a>
+          <a class="mono" href={contact.telHref}>{t('footer.phone')}</a>
+          <a href={contact.mailtoHref}>{t('footer.email')}</a>
         </p>
         <button class="btn btn--secondary btn--on-cream" type="button" id="quote-back">
           {t('contact.form.sent_back')}
@@ -111,13 +132,36 @@ import { t } from '../lib/l10n';
       </div>
     </div>
   </section>
+  <FirstVisit />
+  <RouteFinder />
 </BaseLayout>
 
 <script>
-  // Az űrlap a levelezőprogramot nyitja meg egy előre kitöltött levéllel.
+  // Ajánlatkérés: Web3Forms-on keresztül közvetlenül az info@ címre megy.
+  // Ha nincs beállítva kulcs (src/data/integrations.ts), a levelezőprogramot nyitja meg.
+  import { WEB3FORMS_ACCESS_KEY } from '../data/integrations';
+
   const form = document.getElementById('quote-form') as HTMLFormElement | null;
   const sent = document.getElementById('quote-sent') as HTMLElement | null;
   const back = document.getElementById('quote-back') as HTMLButtonElement | null;
+  const errorBox = document.getElementById('quote-error') as HTMLElement | null;
+
+  const track = (name: string, params: Record<string, string> = {}) => {
+    const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+    w.gtag?.('event', name, params);
+  };
+
+  // Tünetválasztóból érkezve (?tunet=adblue) az üzenet előre kitöltődik.
+  try {
+    const id = new URLSearchParams(location.search).get('tunet');
+    const labels = JSON.parse(form?.dataset.symptoms ?? '{}') as Record<string, string>;
+    const msg = form?.querySelector<HTMLTextAreaElement>('#q-message');
+    if (id && labels[id] && msg && !msg.value) {
+      msg.value = `${form?.dataset.symptomPrefix ?? ''} ${labels[id]}\n\n`;
+    }
+  } catch {
+    /* hibás paraméter: nincs előtöltés */
+  }
 
   const showValidity = (field: HTMLInputElement | HTMLTextAreaElement) => {
     if (field.validity.valueMissing) {
@@ -137,13 +181,24 @@ import { t } from '../lib/l10n';
   // Telefonszám: legalább 7 számjegy
   const phonePattern = /^[+0-9 ()\-]{7,20}$/;
 
-  form?.addEventListener('submit', (ev) => {
+  const showSent = () => {
+    if (!form) return;
+    form.hidden = true;
+    if (sent) {
+      sent.hidden = false;
+      sent.setAttribute('tabindex', '-1');
+      sent.focus();
+    }
+  };
+
+  form?.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const name = form.querySelector<HTMLInputElement>('#q-name');
     const phone = form.querySelector<HTMLInputElement>('#q-phone');
     const car = form.querySelector<HTMLInputElement>('#q-car');
     const date = form.querySelector<HTMLInputElement>('#q-date');
     const message = form.querySelector<HTMLTextAreaElement>('#q-message');
+    const trap = form.querySelector<HTMLInputElement>('input[name="botcheck"]');
     if (!name || !phone) return;
 
     showValidity(name);
@@ -154,20 +209,68 @@ import { t } from '../lib/l10n';
     if (!form.reportValidity()) return;
 
     const d = form.dataset;
-    const lines = [
-      `${d.mailName}: ${name.value.trim()}`,
-      `${d.mailPhone}: ${phone.value.trim()}`,
-      `${d.mailCar}: ${car?.value.trim() || d.defaultCar || ''}`,
-      `${d.mailDate}: ${date?.value.trim() || d.mailNoData || ''}`,
-      '',
-      message?.value.trim() ?? '',
-    ];
-    const subject = d.subject ?? '';
-    const mailto = d.mailto ?? '';
-    window.location.href = `mailto:${mailto}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+    const fields = {
+      name: name.value.trim(),
+      phone: phone.value.trim(),
+      car: car?.value.trim() || d.defaultCar || '',
+      date: date?.value.trim() || d.mailNoData || '',
+      message: message?.value.trim() ?? '',
+    };
 
-    form.hidden = true;
-    if (sent) sent.hidden = false;
+    if (!WEB3FORMS_ACCESS_KEY) {
+      // Tartalék: előre kitöltött levél a levelezőprogramban.
+      const lines = [
+        `${d.mailName}: ${fields.name}`,
+        `${d.mailPhone}: ${fields.phone}`,
+        `${d.mailCar}: ${fields.car}`,
+        `${d.mailDate}: ${fields.date}`,
+        '',
+        fields.message,
+      ];
+      const subject = d.subject ?? '';
+      window.location.href = `mailto:${d.mailto ?? ''}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+      track('generate_lead', { method: 'mailto' });
+      showSent();
+      return;
+    }
+
+    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+    const label = button?.textContent ?? '';
+    if (button) {
+      button.disabled = true;
+      button.textContent = d.sending ?? label;
+    }
+    if (errorBox) errorBox.hidden = true;
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `${d.subject ?? ''} – ${fields.car}`,
+          from_name: fields.name,
+          botcheck: trap?.checked ?? false,
+          [d.mailName ?? 'name']: fields.name,
+          [d.mailPhone ?? 'phone']: fields.phone,
+          [d.mailCar ?? 'car']: fields.car,
+          [d.mailDate ?? 'date']: fields.date,
+          message: fields.message,
+        }),
+      });
+      const json = (await res.json().catch(() => ({}))) as { success?: boolean };
+      if (!res.ok || json.success === false) throw new Error('send failed');
+      track('generate_lead', { method: 'form' });
+      form.reset();
+      showSent();
+    } catch {
+      if (errorBox) errorBox.hidden = false;
+    } finally {
+      if (button) {
+        button.disabled = false;
+        button.textContent = label;
+      }
+    }
   });
 
   back?.addEventListener('click', () => {
@@ -218,6 +321,11 @@ import { t } from '../lib/l10n';
   .contact-info__value {
     margin: 0;
     font-size: 19px;
+  }
+  .contact-info__note {
+    margin: 10px 0 0;
+    font-size: 15px;
+    color: rgba(239, 234, 216, 0.8);
   }
   .contact-info__value a {
     color: var(--on-dark);
@@ -291,5 +399,26 @@ import { t } from '../lib/l10n';
   .quote-sent__fallback a {
     color: var(--oxblood);
     font-size: 18px;
+  }
+  .quote-form__trap {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+    clip-path: inset(50%);
+  }
+  .quote-form__error {
+    margin: 12px 0 0;
+    padding: 12px 14px;
+    border: 2px solid var(--oxblood);
+    border-radius: 8px;
+    color: var(--oxblood);
+    font-weight: 600;
+  }
+  .quote-form button[disabled] {
+    opacity: 0.7;
+    cursor: progress;
   }
 </style>

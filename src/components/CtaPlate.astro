@@ -3,7 +3,8 @@
  * Záró CTA-tábla — a szöveg l10n-ből érkezik (hívási oldalon t()).
  */
 import Screws from './Screws.astro';
-import Icon from './Icon.astro';
+import { t } from '../lib/l10n';
+import { contact } from '../data/contact';
 
 interface Props {
   heading: string;
@@ -18,10 +19,13 @@ const { heading, text, button } = Astro.props;
   <Screws />
   <h2>{heading}</h2>
   <p class="cta-plate__text">{text}</p>
-  <a class="btn btn--primary" href="/kapcsolat">{button}</a>
   <p class="cta-plate__phone">
-    <a class="mono" href="tel:+36703031020">+36 70 303 1020</a>
+    <a class="mono" href={contact.telHref}>{t('footer.phone')}</a>
   </p>
+  <div class="cta-actions">
+    <a class="btn btn--primary" href={contact.telHref}>{t('cta.call')}</a>
+    <a class="btn btn--secondary" href="/kapcsolat">{button}</a>
+  </div>
 </div>
 
 <style>
@@ -35,7 +39,7 @@ const { heading, text, button } = Astro.props;
     max-width: 60ch;
   }
   .cta-plate__phone {
-    margin: 18px 0 0;
+    margin: 10px 0 22px;
   }
   .cta-plate__phone a {
     color: var(--on-dark);

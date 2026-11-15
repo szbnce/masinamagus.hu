@@ -2,8 +2,8 @@
 // Blogcikk-oldalak — a markdown tartalom a src/content/blog/ alól.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Screws from '../../components/Screws.astro';
-import Icon from '../../components/Icon.astro';
 import { t } from '../../lib/l10n';
+import { contact } from '../../data/contact';
 import blogData from '../../content/blogData.json';
 
 export function getStaticPaths() {
@@ -40,9 +40,34 @@ const author = meta?.author ?? fm.author ?? '';
 const readingTime = meta?.readingTime ?? '';
 const category = meta?.category ?? fm.category ?? '';
 const Content = mod.Content;
+
+const SITE = 'https://masinamagus.hu';
+const postUrl = `${SITE}/blog/${slug}`;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: title,
+    description,
+    image: `${SITE}/og.png`,
+    author: { '@type': 'Person', name: author },
+    publisher: { '@type': 'Organization', name: t('site.name'), url: SITE },
+    inLanguage: 'hu-HU',
+    mainEntityOfPage: { '@type': 'WebPage', '@id': postUrl },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('nav.home'), item: `${SITE}/` },
+      { '@type': 'ListItem', position: 2, name: t('nav.blog'), item: `${SITE}/blog` },
+      { '@type': 'ListItem', position: 3, name: title, item: postUrl },
+    ],
+  },
+];
 ---
 
-<BaseLayout title={`${title} | Masinamágus`} description={description}>
+<BaseLayout title={`${title}${t('site.title_suffix')}`} description={description} jsonLd={jsonLd}>
   <article class="post shell">
     <header class="post__head">
       <a class="post__back" href="/blog">← {t('blog.back')}</a>
@@ -70,7 +95,10 @@ const Content = mod.Content;
       <Screws />
       <h2>{t('blog.cta.heading')}</h2>
       <p>{t('blog.cta.text')}</p>
-      <a class="btn btn--primary" href="/kapcsolat">{t('blog.cta.button')}</a>
+      <div class="cta-actions cta-actions--start">
+        <a class="btn btn--primary" href={contact.telHref}>{t('cta.call')}</a>
+        <a class="btn btn--secondary" href="/kapcsolat">{t('blog.cta.button')}</a>
+      </div>
     </aside>
   </article>
 </BaseLayout>

@@ -1,7 +1,8 @@
 {
   "site": {
     "name": "Masinamágus",
-    "tagline": "Mérünk, elemzünk, írunk. Nem tippelünk."
+    "tagline": "Mérünk, elemzünk, írunk. Nem tippelünk.",
+    "title_suffix": " | Masinamágus"
   },
   "nav": {
     "home": "Főoldal",
@@ -22,10 +23,10 @@
   },
   "page": {
     "services": {
-      "title": "Szolgáltatások"
+      "title": "Szolgáltatások – chiptuning, DPF/EGR, AdBlue, kódolás | Masinamágus"
     },
     "contact": {
-      "title": "Kapcsolat"
+      "title": "Kapcsolat és árajánlat – kétbodonyi műhely | Masinamágus"
     }
   },
   "services": {
@@ -39,7 +40,7 @@
       "title": "DPF & EGR szoftveres megoldások"
     },
     "adblue": {
-      "title": "AdBlue / SCR szoftveres hibajavítás"
+      "title": "AdBlue / SCR hibakeresés és javítás"
     },
     "vag": {
       "title": "VAG melegindítás-javítás (1.9/2.0 TDI)"
@@ -53,88 +54,88 @@
     "kicker": "01 / Szolgáltatások",
     "title": "Amit a motorháztető alatt",
     "title_mark": "csinálunk",
-    "lead": "Hét terület, egy mérnöki szemlélet: minden beavatkozás mérésre és tényekre épül, a motor és a hajtáslánc fizikai korlátain belül.",
+    "lead": "Hét terület, egy szemlélet: minden beavatkozás élőadatos ellenőrzésre és tényekre épül, a motor és a hajtáslánc fizikai korlátain belül.",
     "more_link": "Részletek",
     "back_link": "Vissza a szolgáltatásokhoz",
     "items": [
       {
         "icon": "gauge",
         "title": "Stage 1 Chiptuning",
-        "description": "Érezhető erő- és nyomatéktöbblet hardveres átalakítás nélkül, a gyári biztonsági határok megtartásával.",
+        "description": "Érezhető erő- és nyomatéktöbblet hardveres átalakítás nélkül, az autó állapotához igazítva.",
         "slug": "/szolgaltatasok/chiptuning-stage-1"
       },
       {
         "icon": "leaf",
         "title": "Eco-Tuning",
-        "description": "Mérhető fogyasztáscsökkentés a nyomaték csúcspontjának alacsonyabb fordulatra tolásával. Flottáknak is.",
+        "description": "Használatfüggő fogyasztáscsökkentés a nyomaték csúcspontjának alacsonyabb fordulatra tolásával. Flottáknak is.",
         "slug": "/szolgaltatasok/eco-tuning-fogyasztascsokkentes"
       },
       {
         "icon": "filter",
         "title": "DPF & EGR megoldások",
-        "description": "Eltömődött részecskeszűrő, leragadt EGR, folyamatos regenerálás – szoftveres megoldás, szakszerűen. Csak zárt pályára.",
+        "description": "Eltömődött részecskeszűrő, leragadt EGR, folyamatos regenerálás: először hibafeltárás és a szabályos javítás útja. Szoftveres módosítás csak zárt pályára (ÁSZF 6. pont).",
         "slug": "/szolgaltatasok/egr-dpf-szoftveres-megoldasok"
       },
       {
         "icon": "alert",
         "title": "AdBlue / SCR hibajavítás",
-        "description": "Megállt a visszaszámláló? NOx szenzor, szivattyú, fűtőszál hiba helyett végleges szoftveres megoldás. Csak zárt pályára.",
+        "description": "Megállt a visszaszámláló? Először kiderítjük a hiba okát (érzékelő, adagoló, szivattyú), és megmondjuk a szabályos javítást. Szoftveres módosítás csak zárt pályára (ÁSZF 6. pont).",
         "slug": "/szolgaltatasok/adblue-szoftveres-javitas"
       },
       {
         "icon": "thermometer",
         "title": "VAG melegindítás javítás",
-        "description": "„Teker, de nem indul melegen” – a 1.9 és 2.0 TDI-k tipikus szoftveres hibája, alkatrészcsere nélkül orvosolva.",
+        "description": "„Teker, de nem indul melegen” – a 1.9 és 2.0 TDI-k jellemző tünete; logolással megnézzük, hogy szoftveres korrekció szóba jön-e.",
         "slug": "/szolgaltatasok/vag-meleginditas-javitas"
       },
       {
         "icon": "code",
         "title": "Kódolás & rejtett funkciók",
-        "description": "Start-Stop memória, CarPlay, Video in Motion és további kényelmi funkciók aktiválása BMW, Audi, VW, Skoda modellekben.",
+        "description": "Start-Stop memória, CarPlay, Video in Motion (közúti használata a vezető felelőssége) és további kényelmi funkciók BMW, Audi, VW, Skoda modellekben.",
         "slug": "/szolgaltatasok/bmw-audi-rejtett-funkciok-kodolas"
       },
       {
         "icon": "map",
         "title": "Navigáció & térképfrissítés",
-        "description": "Gyári MMI, iDrive és Discover rendszerek frissítése a legújabb európai térképekkel, firmware-rel és magyarítással.",
+        "description": "Gyári MMI, iDrive és Discover rendszerek térkép- és firmware-frissítése, magyarítással – a rendszer által támogatott verzióra.",
         "slug": "/szolgaltatasok/navigacio-terkep-frissites"
       }
     ]
   },
   "home": {
     "meta": {
-      "title": "Masinamágus – ECU optimalizálás, chiptuning és diagnosztika Kétbodonyban",
-      "description": "Egyedi ECU kalibráció, chiptuning, eco-tuning és szoftveres hibajavítás Kétbodonyban. 25 év gépészeti tapasztalat, mérnöki precizitás, archivált gyári szoftver. Kérjen árajánlatot."
+      "title": "Masinamágus – ECU, chiptuning, AdBlue | Kétbodony, Nyugat-Nógrád",
+      "description": "ECU-kalibráció, chiptuning és hibakeresés Kétbodonyban, Nyugat-Nógrádban. Egy műhely, időpont-egyeztetéssel. Kérjen árajánlatot."
     },
     "world": {
-      "slogan": "EGYEDI ECU-KALIBRÁCIÓ — MÉRTEN.",
-      "note": "IDŐPONT-EGYEZTETÉSSEL · SZEMÉLYES MUNKA",
-      "cta_primary": "Kérjen árajánlatot",
-      "cta_secondary": "Szolgáltatások",
-      "hero_h1": "Egyedi ECU-kalibráció, mérten — Kétbodony"
+      "slogan": "CHIPTUNING · MOTORVEZÉRLŐ-JAVÍTÁS · HIBAKÓD-KIOLVASÁS",
+      "note": "KÉTBODONYI MŰHELY · AZ AUTÓT HOZZA EL · IDŐPONT-EGYEZTETÉSSEL",
+      "cta_primary": "Hívjon most",
+      "cta_secondary": "Írásban kérek ajánlatot",
+      "hero_h1": "Chiptuning, motorvezérlő-javítás és hibakód-kiolvasás – Kétbodony"
     },
     "plates": {
       "stage1": {
-        "fact": "Saját fájlból, mért előtte-utána eredménnyel."
+        "fact": "Saját fájlból, élőadattal ellenőrizve."
       },
       "eco": {
         "fact": "Fogyasztáscsökkentés a használathoz igazítva."
       },
       "dpfegr": {
-        "fact": "Csak zárt pálya, K+F, hobby — ÁSZF 6.2."
+        "fact": "Először hibafeltárás. Szoftver csak zárt pályára – ÁSZF 6. pont."
       },
       "adblue": {
-        "fact": "Visszaszámláló és hibajelzés szoftveres javítása."
+        "fact": "Először kiderítjük a hiba okát és a szabályos javítást."
       }
     },
     "medal": {
-      "line1": "MÉRT · ARCHIVÁLVA",
-      "line2": "GYÁRI ÁLLAPOT INGYEN VISSZAÁLLÍTHATÓ"
+      "line1": "ADATRÖGZÍTVE · GYÁRI FÁJL ARCHIVÁLVA",
+      "line2": "A GYÁRI FÁJL VISSZAÍRHATÓ"
     },
     "demo": {
-      "label": "MÉRT ÉRTÉKEK — SZINTETIKUS DEMÓ",
-      "title": "Előtte. Utána. Mérve.",
-      "lead": "Minden kalibráció két számon: az előtte-utána értékek kifüggesztve, tabuláris számmal — nem a szövegbe rejtve. Az alábbi értékek szintetikus demóadatok, nem garantált eredmény.",
+      "label": "SZEMLÉLTETŐ PÉLDA — NEM MÉRÉSI EREDMÉNY",
+      "title": "Így néz ki egy előtte–utána lap",
+      "lead": "Minden munkánál megmutatjuk az előtte-utána értékeket, számokkal. Az alábbi táblázat kitalált szemléltető példa a formátumra: nem valós autó, nem mérési eredmény és nem ígért eredmény.",
       "col_metric": "Mérték",
       "col_before": "Előtte",
       "col_after": "Utána",
@@ -159,57 +160,65 @@
           "delta": "−0,4"
         }
       ],
-      "archived": "A gyári szoftver örökösre archiválva",
-      "foot": "A számok szintetikus demóadatok."
+      "archived": "A gyári szoftver archiválva",
+      "foot": "Szemléltető példa kitalált számokkal. Nem mérési eredmény, nem ügyfélautó."
+    },
+    "localarea": {
+      "title": "Nyugat-Nógrádból és a Váci járásból is hozzánk hozzák",
+      "lead": "Egyetlen műhelyünk van, Kétbodonyban (Nógrád vármegye, Rétsági járás). Az autót ide kell hozni, előzetes időpont-egyeztetéssel – kiszállás nincs.",
+      "towns_intro": "Hozzánk jönnek többek között:",
+      "towns": "Rétság, Romhány, Diósjenő, Nagyoroszi és a Rétsági járás többi települése, Balassagyarmat felől, valamint Vác, Nagymaros és Szob irányából.",
+      "note": "Telefonon egyeztetünk időpontot, és megmondjuk, mit érdemes hozni.",
+      "cta": "Útvonal a műhelyhez"
     }
   },
   "hero": {
     "kicker": "ECU optimalizálás · Chiptuning · Diagnosztika",
     "title_a": "Vezérlés a",
     "title_mark": "vérünkben.",
-    "subtitle": "Ahol a 25 éves gépészeti rutin és a modern szoftverfejlesztés találkozik. Egyedi ECU kalibráció és hibajavítás – mérve, nem tippelve, Kétbodonyban.",
+    "subtitle": "Ahol Szabó Zsolt 25 éves gépészeti tapasztalata és Szabó Bence szoftverfejlesztői tudása találkozik. Egyedi motorvezérlő-kalibráció és hibajavítás – élőadattal ellenőrizve, nem tippelve, Kétbodonyban.",
     "cta_primary": "Árajánlatot kérek",
     "cta_secondary": "Szolgáltatások",
     "stats": [
       {
         "num": "25",
         "unit": " év",
-        "label": "Gépészeti tapasztalat"
+        "label": "Gépészeti tapasztalat – Szabó Zsolt"
       },
       {
         "num": "1–2",
         "unit": " nap",
-        "label": "Átlagos átfutás"
+        "label": "Jellemző átfutás"
       },
       {
         "num": "100",
         "unit": "%",
-        "label": "Egyedi kalibráció"
+        "label": "Egyedi kalibráció: minden autó a saját, kiolvasott fájljából"
       }
     ]
   },
   "trust": {
-    "label": "Miért válasszon minket",
+    "label": "Amit minden munkánál vállalunk",
     "items": [
       {
         "icon": "cpu",
         "title": "Nem sablonfájl",
-        "text": "Egyedi kalibráció az Ön autója letöltött, eredeti fájljából – nem kész, bizonytalan eredetű tömegfájl."
+        "text": "Az autó saját, kiolvasott fájlja az alap. Szakmai partnerrel készítjük, és mi ellenőrizzük."
       },
       {
         "icon": "database",
         "title": "Gyári program archiválva",
-        "text": "Az eredeti szoftvert örökösre archiváljuk, így bármikor ingyenesen visszaállítható a gyári állapot."
+        "text": "Az eredeti szoftvert archiváljuk. A gyári állapot visszaírása díjmentes, ha a vezérlő műszakilag ép."
       },
       {
         "icon": "activity",
-        "title": "Mérés előtte és utána",
-        "text": "Előzetes és utólagos élőadatos diagnosztika, kontrollmérés. Csak stabil paraméterekkel engedünk útnak."
+        "title": "Élőadatos ellenőrzés előtte és utána",
+        "text": "Előzetes és utólagos élőadatos diagnosztika, logolt próbakör. Csak akkor adjuk át az autót, ha az értékek rendben vannak."
       },
       {
         "icon": "clock",
         "title": "Nem futószalag",
-        "text": "1–2 munkanap alatt elkészülünk. A minőségi munkához idő kell – de nem marad hetekig autó nélkül."
+        "text": "Jellemzően 1–2 munkanap, a munkától és az alkatrészektől függően. A minőségi munkához idő kell."
       }
     ]
   },
@@ -219,39 +228,39 @@
     "title_mark": "„Mágus”",
     "title_b": "duó",
     "tagline": "„Mérünk, elemzünk, írunk. Nem tippelünk.”",
-    "intro": "Két generáció, egy műhely: ahol a klasszikus gépészeti diagnosztika találkozik a modern motorvezérlő-szoftverek ismeretével. Nem futószalagon tuningolunk – minden autót egyedileg mérünk és hangolunk.",
+    "intro": "Két generáció, egy műhely: ahol a klasszikus gépészeti diagnosztika találkozik a modern motorvezérlő-szoftverek ismeretével. Nem futószalagon tuningolunk – minden autót egyedileg vizsgálunk és hangolunk, élőadattal ellenőrizve.",
     "profile_1_name": "Szabó Zsolt",
     "profile_1_role": "A gépészeti agy",
-    "profile_1_desc": "25 év a motortérben. Ismeri a vas minden rezdülését, mielőtt még a laptopot rádugnánk.",
+    "profile_1_desc": "25 év gépészeti tapasztalat a motortérben. Ismeri a vas minden rezdülését, mielőtt még a laptopot rádugnánk.",
     "profile_2_name": "Szabó Bence",
-    "profile_2_role": "A kódfelelős",
-    "profile_2_desc": "Szoftverfejlesztői háttérrel látja át az ECU logikáját. Ahol a mechanika véget ér, ott kezdődik az ő birodalma.",
-    "table_title_a": "Mérnök",
+    "profile_2_role": "A szoftveres oldal",
+    "profile_2_desc": "Szoftverfejlesztői háttérrel kezeli a vezérlők kiolvasását, írását és ellenőrzését. Ahol a mechanika véget ér, ott kezdődik az ő birodalma.",
+    "table_title_a": "Egyedi",
     "table_title_mark": "vs.",
-    "table_title_b": "sufnituning",
+    "table_title_b": "tömegfájl",
     "table_header_1": "Szempont",
     "table_header_2": "Masinamágus",
-    "table_header_3": "Átlagos fájlhuszár",
+    "table_header_3": "Tömegfájlos megoldás",
     "table_rows": [
       {
         "title": "Szoftver forrása",
-        "col1": "Saját fejlesztésű, egyedi kalibráció",
-        "col2": "Vásárolt, bizonytalan eredetű „tömegfájl”"
+        "col1": "Az autó saját, kiolvasott fájljából készül, szakmai partnerrel, ellenőrizve",
+        "col2": "Általános, előre elkészített fájl"
       },
       {
-        "title": "Biztonsági limitek",
-        "col1": "Gyári védelmi funkciók és nyomatékhatárok megtartva",
-        "col2": "Védelmek kiiktatva a látványosabb számokért"
+        "title": "Védelmi funkciók",
+        "col1": "A gyári védelmi funkciókat nem kapcsoljuk ki; a nyomatékhatárokat az autó állapotához igazítva emeljük",
+        "col2": "A beállítás nem az adott autóhoz igazított"
       },
       {
         "title": "Állapotfelmérés",
         "col1": "Csak műszakilag hibátlan autót módosítunk",
-        "col2": "Bármire ráírják, aminek van OBD csatlakozója"
+        "col2": "Az állapotfelmérés nem feltétlenül része a szolgáltatásnak"
       },
       {
         "title": "Adatbiztonság",
-        "col1": "Eredeti szoftver örökös archiválása",
-        "col2": "Ha elveszik az eredeti, így jártál"
+        "col1": "Az eredeti szoftvert archiváljuk",
+        "col2": "Az eredeti fájl mentése nem mindig része a szolgáltatásnak"
       }
     ]
   },
@@ -267,8 +276,8 @@
       },
       {
         "num": "02",
-        "title": "Logolás",
-        "description": "Menet közbeni paramétervizsgálat. A számok nem hazudnak."
+        "title": "Logolás (adatrögzítés)",
+        "description": "Menet közben rögzítjük a motor adatait. Tények, nem tippek."
       },
       {
         "num": "03",
@@ -277,8 +286,8 @@
       },
       {
         "num": "04",
-        "title": "Validálás",
-        "description": "Próbakör és kontrollmérés. Csak akkor távozhatsz, ha minden paraméter stabil."
+        "title": "Ellenőrzés",
+        "description": "Logolt próbakör és hibakód-ellenőrzés. Csak akkor adjuk át az autót, ha az értékek rendben vannak."
       }
     ]
   },
@@ -289,27 +298,31 @@
     "items": [
       {
         "q": "Mennyibe kerül egy beavatkozás?",
-        "a": "Minden autó és vezérlőtípus más munkát igényel, ezért nem fix árlistával dolgozunk – minden autóra pontos, egyedi árajánlatot adunk, rejtett költségek nélkül. Írja meg az autója típusát, és küldjük az árat."
+        "a": "Minden autó és vezérlőtípus más munkát igényel, ezért nem fix árlistával dolgozunk. Az árat a munka előtt megmondjuk, telefonon is, és csak az Ön jóváhagyásával kezdünk dolgozni. Hívjon, vagy írja meg az autója típusát."
       },
       {
         "q": "Mennyi időt vesz igénybe a munka?",
-        "a": "A legtöbb beavatkozás 1–2 munkanap alatt elkészül. Nem sietünk: a minőségi kalibrációhoz idő kell, de nem marad hetekig autó nélkül."
+        "a": "A legtöbb beavatkozás jellemzően 1–2 munkanap alatt elkészül, a munkától és az alkatrészektől függően. A pontos időt az egyeztetéskor megmondjuk."
+      },
+      {
+        "q": "Kijöttök hozzám, vagy el kell vinnem az autót?",
+        "a": "Az autót el kell hozni: minden munka a kétbodonyi műhelyben (2655 Kétbodony, Rákóczi út 36.) készül, kiszállást nem vállalunk. A műhelyben van meg minden eszköz az ellenőrzéshez és a biztonságos íráshoz."
       },
       {
         "q": "Visszaállítható a gyári állapot?",
-        "a": "Igen. Minden autó eredeti (gyári) szoftverét archiváljuk, így a módosítás bármikor ingyenesen visszafordítható az eredeti állapotra."
+        "a": "Igen, ha a vezérlő műszakilag ép. Minden autó eredeti (gyári) szoftverét archiváljuk, és a gyári állapot visszaírása ilyenkor díjmentes (ÁSZF 10.4). Ha a vezérlő sérült, vagy más már beavatkozott rajta, ezt előre megmondjuk."
       },
       {
         "q": "Kell-e hardveres átalakítás a Stage 1-hez?",
-        "a": "Nem. A Stage 1 optimalizálás kizárólag szoftveres: a gyári turbó, befecskendezők és kipufogórendszer tökéletesen elegendőek a biztonságos erőtöbblet eléréséhez."
+        "a": "Nem. A Stage 1 kizárólag szoftveres; hardverelemet nem cserélünk. A legtöbb esetben a gyári turbó, a befecskendezők és a kipufogórendszer elegendők; ezt az előzetes állapotfelmérés dönti el."
       },
       {
         "q": "Közúton használható a DPF, EGR vagy AdBlue módosítás?",
-        "a": "A környezetvédelmi rendszerek (DPF, EGR, SCR) szoftveres módosítása kizárólag zárt pályás (verseny) használatra engedélyezett. A közúti forgalomban a módosítás a jármű környezetvédelmi besorolását érintheti, és hatósági eljárást vonhat maga után."
+        "a": "Nem. A környezetvédelmi rendszerek szoftveres módosítása csak zárt pályás, közúton nem használt járműre készül, írásos nyilatkozattal (ÁSZF 6. pont). Közúton használt autónál a gyári rendszer szabályos javítása a járható út."
       },
       {
         "q": "Elveszítem a gyári garanciámat?",
-        "a": "A szoftveres módosítás a gyártói garanciát érintheti – ezt minden esetben előre jelezzük, mielőtt bármihez hozzányúlnánk."
+        "a": "A gyártói vagy márkakereskedői garancia a szoftveres módosítás miatt megszűnhet, vagy a gyártó elutasíthatja a garanciális igényt. Ezt a megrendelés előtt jelezzük."
       },
       {
         "q": "Milyen autókat vállaltok?",
@@ -318,6 +331,14 @@
       {
         "q": "Hol található a műhely?",
         "a": "2655 Kétbodony, Rákóczi út 36. Balassagyarmattól ~15 percre, Váctól ~35 percre – forgalmi dugók nélkül."
+      },
+      {
+        "q": "Közúton használom az autót, és AdBlue/DPF hibás. Mit tudnak tenni?",
+        "a": "Először kiolvassuk a hibakódokat, és megvizsgáljuk a rendszert: az érzékelő, az adagoló, a szivattyú vagy a szűrő állapotát. Kiderítjük a valódi okot, és megmondjuk, mi a szabályos javítás útja. A szoftveres módosítás csak zárt pályás járműre készül (ÁSZF 6. pont)."
+      },
+      {
+        "q": "Mennyibe kerül a hibakód-kiolvasás?",
+        "a": "Az árat mindig a munka előtt megmondjuk, telefonon is. Hívjon, mondja el az autó típusát és a tünetet, és csak az Ön jóváhagyásával kezdünk dolgozni."
       }
     ]
   },
@@ -325,7 +346,7 @@
     "kicker": "05 / Kapcsolat",
     "title_a": "Kérjen",
     "title_mark": "árajánlatot",
-    "lead": "Írja meg az autója típusát és a kérdését – pontos, egyedi árajánlatot küldünk. Ha sürgős, hívjon telefonon.",
+    "lead": "Hívjon – telefonon a leggyorsabb. Ha inkább írna, küldje el az autó típusát és a kérdését, és visszajelzünk. Minden munka a kétbodonyi műhelyben készül.",
     "phone_label": "Telefon",
     "email_label": "E-mail",
     "address_label": "Műhely",
@@ -348,11 +369,18 @@
       "mail_car": "Autó",
       "mail_date": "Preferált időpont",
       "mail_no_data": "–",
-      "sent_title": "Az üzeneted a leveleződben vár",
-      "sent_body": "A levelezőprogramja megnyílt egy előre kitöltött levéllel. Küldje el, és 1–2 munkanapon belül válaszolunk – a levél addig Önnél van, nem nálunk.",
+      "sent_title": "Az üzenete a levelezőjében vár",
+      "sent_body": "A levelezőprogramja megnyílt egy előre kitöltött levéllel. Küldje el, és munkanapokon igyekszünk még aznap, de legkésőbb 2 munkanapon belül válaszolni – a levél addig Önnél van, nem nálunk.",
       "sent_fallback": "Nem nyílt meg a levelezője? Írjon vagy hívjon közvetlenül:",
-      "sent_back": "Vissza az űrlaphoz"
-    }
+      "sent_back": "Vissza az űrlaphoz",
+      "note_direct": "Az adatait kizárólag az árajánlatadáshoz használjuk. Sürgős esetben inkább hívjon.",
+      "sending": "Küldés…",
+      "sent_ok_title": "Megkaptuk az üzenetét",
+      "sent_ok_body": "Munkanapokon igyekszünk még aznap, de legkésőbb 2 munkanapon belül visszajelezni. Ha sürgős, hívjon nyugodtan.",
+      "error_send": "Nem sikerült elküldeni az üzenetet. Kérjük, próbálja újra, vagy hívjon telefonon.",
+      "symptom_prefix": "Tünet:"
+    },
+    "region": "Nógrád vármegye, Rétsági járás – Nyugat-Nógrád"
   },
   "blog": {
     "meta": {
@@ -410,51 +438,56 @@
     "required_consent": "A feliratkozáshoz a hozzájárulás megadása szükséges.",
     "mail_subject": "Hírlevél-feliratkozás",
     "sent_title": "A levele a levelezőjében vár",
-    "sent_body": "Küldje el, és végleges a feliratkozás – az e-mail címe addig nem kerül hozzánk.",
+    "sent_body": "Küldje el, és ezzel megtörténik a feliratkozás – az e-mail címe addig nem kerül hozzánk.",
     "sent_fallback": "Nem nyílt meg a levelezője? Írjon közvetlenül:",
     "sent_back": "Vissza az űrlaphoz",
-    "mailto_note": "A gomb az Ön levelezőprogramját nyitja meg; a feliratkozás az üzenet elküldésével válik véglegessé."
+    "mailto_note": "A gomb az Ön levelezőprogramját nyitja meg; a feliratkozás az üzenet elküldésével lép életbe."
   },
   "references": {
     "kicker": "Munkáink",
-    "title_a": "Mért, nem",
+    "title_a": "Logolt, nem",
     "title_mark": "tippelt.",
-    "lead": "Minden beavatkozás dokumentált: élőadatos kontrollmérés előtte és utána, archivált gyári fájl, visszaállítható állapot. A munkatípusok, amikkel nap mint nap találkozunk:",
+    "lead": "Minden beavatkozás dokumentált: élőadatos ellenőrzés előtte és utána, archivált gyári fájl. A munkatípusok, amikkel nap mint nap találkozunk:",
     "items": [
       {
         "title": "Diesel Stage 1",
-        "text": "EDC16/EDC17 vezérlők egyedi kalibrációja a letöltött gyári fájlból. Érzékelhető erő- és nyomatéktöbblet, stabil alapjárat, kontrollméréssel igazolva."
+        "text": "EDC16/EDC17 vezérlők kalibrációja az autó saját, kiolvasott fájljából. Érezhető erő- és nyomatéktöbblet a cél; a stabil alapjáratot élőadat-logolással ellenőrizzük. A teljesítménynövekedés a kalibráció tervezett értéke, nem padon mért adat."
       },
       {
         "title": "DPF / EGR megoldások",
-        "text": "Elöregedett, dugulásra hajlamos részecskeszűrő- és EGR-rendszerek szoftveres kezelése. Zárt pályás használatra, az eredeti állapot archiválva marad."
+        "text": "Elöregedett, dugulásra hajlamos részecskeszűrő- és EGR-rendszerek. Először megvizsgáljuk, javítható-e a gyári rendszer. Szoftveres módosítás csak zárt pályás járműre (ÁSZF 6. pont)."
       },
       {
         "title": "AdBlue / SCR hibajavítás",
-        "text": "Megállt visszaszámláló, szivattyú- és adagolóhibák végleges, szoftveres orvoslása – alkatrészcserétől mentesen, visszaállítható módon."
+        "text": "Megállt visszaszámláló, szivattyú- és adagolóhiba: először kiderítjük a valódi okot, és megmondjuk a szabályos javítás útját. Szoftveres módosítás csak zárt pályás járműre (ÁSZF 6. pont)."
       }
     ],
     "proof_title": "Ami minden munkához jár",
     "proof": [
-      "Élőadatos diagnosztika és kontrollmérés",
-      "A gyári szoftver örökösre archiválva",
-      "Visszaállítás gyári állapotba bármikor",
-      "Szoftveres szavatosság a kódra"
+      "Élőadatos diagnosztika és logolt ellenőrzés",
+      "A gyári szoftver archiválva",
+      "Gyári állapot visszaírása díjmentesen, ha a vezérlő műszakilag ép",
+      "Az árat a munka előtt megmondjuk"
     ],
     "cta": "Kérjen részletes, autótípusra szabott referenciát",
-    "reviews_title": "Ügyfeleink mondták",
+    "reviews_title": "Ügyfélvélemény",
     "reviews": [
       {
         "name": "H. Martin",
         "car": "Volkswagen Golf VII · Stage 1",
         "quote": "Sokkal erősebb lett az autóm, és nem eszik annyit!"
-      },
-      {
-        "name": "S. Zsolt",
-        "car": "Mercedes Sprinter OM651 · Stage 1",
-        "quote": "163 ló helyett 193 ló lett, sokkal egyenletesebben húz a pályán!"
       }
-    ]
+    ],
+    "own_case": {
+      "label": "A saját autónk — a kalibráció tervezett értékei",
+      "title": "Mercedes Sprinter OM651 · Stage 1",
+      "before": "163 LE",
+      "after": "193 LE",
+      "delta": "+30 LE",
+      "text": "A műhely munkaautója, saját kiolvasott fájlból; a gyári fájl archiválva.",
+      "delta_torque": "+100 Nm",
+      "note": "Ezek a kalibráció szerinti tervezett értékek, NEM padon mért eredmények; a valós érték ettől eltérhet."
+    }
   },
   "glossary": {
     "meta": {
@@ -480,7 +513,7 @@
       },
       {
         "term": "Stage 1",
-        "def": "A vezérlő szoftverének módosítása hardverátalakítás nélkül. A gyári biztonsági határok megtartásával ér el érzékelhető erő- és nyomatéktöbbletet."
+        "def": "A vezérlő szoftverének módosítása hardverátalakítás nélkül. Érezhető erő- és nyomatéktöbbletet céloz, a hajtáslánc terhelhetőségét figyelembe véve."
       },
       {
         "term": "Tuningbox",
@@ -532,7 +565,7 @@
       },
       {
         "term": "Élőadat",
-        "def": "A motor működési paraméterei valós időben (fordulatszám, hőmérséklet, nyomások, keverékarány). A kontrollmérés ezek alapján igazolja, hogy a beavatkozás után minden paraméter a határokon belül maradt."
+        "def": "A motor működési paraméterei valós időben (fordulatszám, hőmérséklet, nyomások, keverékarány). Az ellenőrzés ezek alapján mutatja meg, hogy a beavatkozás után az értékek a határokon belül maradtak-e."
       },
       {
         "term": "BDM / Boot",
@@ -540,113 +573,118 @@
       },
       {
         "term": "Dinamométer (pad)",
-        "def": "Teljesítménymérő pad, amelyen a motor teljesítménye és nyomatékgörbéje mérhető. A mérés objektív képet ad a beavatkozás eredményéről."
+        "def": "Teljesítménymérő pad, amelyen a motor teljesítménye és nyomatékgörbéje mérhető. Műhelyünkben jelenleg nincs teljesítménypad; az ellenőrzés élőadat-logolással történik."
       },
       {
         "term": "Archiválás",
-        "def": "Az eredeti, gyári szoftverállomány elmentése. Ez teszi lehetővé, hogy az autó bármikor visszaállítható legyen a gyári állapotba."
+        "def": "Az eredeti, gyári szoftverállomány elmentése. Ez teszi lehetővé, hogy az autó visszaállítható legyen a gyári állapotba, ha a vezérlő műszakilag ép."
       }
     ]
   },
   "calc": {
     "title": "Megtérülés-kalkulátor",
-    "lead": "Számolja ki, körülbelül mennyit spórolhat az eco-tuninggal. A becslés a tapasztalati 5–15% közötti fogyasztáscsökkentésen alapul.",
+    "lead": "Számolja ki, körülbelül mennyit spórolhat az eco-tuninggal. A kalkulátor tájékoztató jellegű, 5–15%-os feltételezéssel számol; a tényleges megtakarítás a használattól függ.",
     "consumption_label": "Jelenlegi fogyasztás (l/100 km)",
     "km_label": "Éves futásteljesítmény (km)",
     "fuel_label": "Üzemanyagár (Ft/l)",
     "result_label": "Becsült éves megtakarítás",
     "result_none": "Adjon meg értékeket a számításhoz.",
-    "low_tag": "óvatos becslés (5%)",
-    "high_tag": "optimista becslés (15%)",
+    "low_tag": "alacsony feltételezés (5%)",
+    "high_tag": "magas feltételezés (15%)",
     "note": "A kalkulátor tájékoztató jellegű becslés, nem garantált eredmény. A tényleges megtakarítás a vezetési stílustól, az úttípustól és az autó műszaki állapotától függ.",
-    "cta": "Kérjen pontosabb, autójára szabott becslést"
+    "cta": "Kérjen pontosabb, autójára szabott becslést",
+    "unit_consumption": "l/100 km",
+    "unit_km": "km",
+    "unit_fuel": "Ft/l",
+    "currency": "Ft"
   },
   "footer": {
-    "brand_desc": "Mérnöki precizitás a motorháztető alatt. Ha nem csak tippelni akar, hanem tudni.",
+    "brand_desc": "Pontos, dokumentált munka a motorháztető alatt. Ha nem csak tippelni akar, hanem tudni.",
     "links": "Gyorslinkek",
     "services_title": "Szolgáltatások",
     "contact": "Kapcsolat",
     "location": "2655 Kétbodony, Rákóczi út 36.",
-    "phone": "+36 70 303 1020",
+    "phone": "+36 20 246 8226",
     "email": "info@masinamagus.hu",
-    "disclaimer": "Fontos: A környezetvédelmi rendszerek (DPF, EGR, SCR) szoftveres módosítása kizárólag zárt pályás (verseny) használatra engedélyezett! A közúti forgalomban a módosítás a jármű környezetvédelmi besorolását érintheti, és hatósági eljárást vonhat maga után.",
-    "copyright": "Minden jog fenntartva – Masinamágus 2026",
+    "copyright": "Minden jog fenntartva – Masinamágus",
     "aszf": "ÁSZF",
     "gdpr": "Adatkezelés",
     "glossary": "Szakszótár",
-    "newsletter": "Hírlevél"
+    "newsletter": "Hírlevél",
+    "operator": "Üzemeltető: Szabó Zsolt E.V.",
+    "region": "Nógrád vármegye, Rétsági járás – Nyugat-Nógrád"
   },
   "pages": {
     "stage1": {
       "meta": {
-        "title": "Stage 1 Chiptuning | Biztonságos teljesítménynövelés | Masinamágus",
-        "description": "Prémium Stage 1 chiptuning Kétbodonyban. Erősebb motor, jobb gyorsulás, szoftveres optimalizálás a gyári határokon belül, egyedi kalibrációval."
+        "title": "Stage 1 Chiptuning Kétbodony, Nyugat-Nógrád | Masinamágus",
+        "description": "Stage 1 chiptuning Kétbodonyban. Érezhető erőtöbblet hardveres átalakítás nélkül, szoftveres kalibrációval az autó saját fájljából."
       },
       "hero": {
         "title_a": "Stage 1",
         "title_mark": "Chiptuning",
-        "subtitle": "Biztonságos teljesítménynövelés és nyomatékoptimalizálás Kétbodonyban, kibontakoztatva a motorban rejlő gyári tartalékokat."
+        "subtitle": "Stage 1 szoftveres optimalizálás hardverátalakítás nélkül, a hajtáslánc terhelhetőségét figyelembe véve."
       },
       "intro": {
         "heading": "Mi az a Stage 1 optimalizálás?",
         "paragraphs": [
           "A gyártók a legtöbb modern motort jelentős biztonsági tartalékkal tervezik, hogy eltérő éghajlatokon (extrém hideg vagy meleg), változó üzemanyag-minőség mellett, és elhanyagolt karbantartás esetén is túléljék a garanciaidőt.",
-          "A Stage 1 chiptuning során ezeket az indokolatlanul szűk szoftveres korlátokat (Torque Limiters, Boost Limits) hangoljuk finomra. Nincs szükség hardveres átalakításra; a gyári turbó, befecskendezők és kipufogórendszer tökéletesen elegendőek a biztonságos erőtöbblet eléréséhez."
+          "A Stage 1 chiptuning során ezeket a szűkre szabott szoftveres korlátokat (nyomatékkorlátok, töltőnyomás-korlátok) hangoljuk finomra. Nincs szükség hardveres átalakításra. A legtöbb esetben a gyári turbó, a befecskendezők és a kipufogórendszer elegendők az erőtöbblethez; ezt az előzetes állapotfelmérés dönti el."
         ]
       },
       "features": [
         {
           "icon": "activity",
-          "title": "20–30% erőtöbblet",
-          "text": "Megnövekedett lóerő és drasztikusan magasabb forgatónyomaték a dinamikusabb előzésekért."
+          "title": "Érezhető erő- és nyomatéktöbblet",
+          "text": "A pontos érték autónként eltér. A kalibráció tervezett értékét előre megmondjuk; padon mért adatot nem ígérünk."
         },
         {
           "icon": "shield",
-          "title": "Gyári határokon belül",
-          "text": "A paramétereket a motor és a hajtáslánc fizikai teherbírásához igazítjuk, figyelve a kipufogógáz-hőmérsékletre (EGT)."
+          "title": "Terhelhetőséghez igazítva",
+          "text": "A gyári védelmi funkciókat nem kapcsoljuk ki; a nyomatékhatárokat az autó állapotához igazítva emeljük, figyelve a kipufogógáz-hőmérsékletre (EGT)."
         },
         {
           "icon": "wrench",
           "title": "Hardver nélkül",
-          "text": "Tisztán szoftveres beavatkozás – nincs megbontás, nincs utángyártott alkatrész, nincs meglepetés."
+          "text": "Tisztán szoftveres beavatkozás, hardverelem-csere nélkül."
         }
       ],
       "guarantees": {
-        "heading": "A Masinamágus garancia",
+        "heading": "Amit minden Stage 1 munkánál vállalunk",
         "items": [
           "Előzetes és utólagos élő adatos motordiagnosztika.",
-          "Egyedi szoftverírás az Ön autója letöltött, eredeti (Ori) fájlja alapján.",
-          "Az eredeti szoftver archiválása: bármikor ingyenesen visszaállítható a gyári állapot."
+          "Egyedi szoftverírás az Ön autója kiolvasott, eredeti (Ori) fájlja alapján.",
+          "Az eredeti szoftver archiválása: ha a vezérlő műszakilag ép, a gyári állapot visszaírása díjmentes."
         ]
       },
       "cta": {
-        "heading": "Szeretné kihozni a maximumot az autójából?",
+        "heading": "Kíváncsi, mit tud az Ön autója?",
         "text": "Műhelyünk Kétbodonyban található, így Balassagyarmatról (15 perc) és Vácról (35 perc) is gyorsan, forgalmi dugók nélkül megközelíthető.",
         "button": "Árajánlatkérés az Ön autójára"
       }
     },
     "eco": {
       "meta": {
-        "title": "Eco-Tuning | Fogyasztáscsökkentés szoftveresen | Masinamágus",
-        "description": "Csökkentse autója üzemanyag-fogyasztását szoftveres Eco-Tuning segítségével. Gazdaságosabb üzemeltetés optimalizált motorvezérléssel Kétbodonyban."
+        "title": "Eco-Tuning, fogyasztáscsökkentés – Kétbodony | Masinamágus",
+        "description": "Szoftveres Eco-Tuning Kétbodonyban: optimalizált motorvezérléssel a fogyasztás a használattól függően csökkenhet."
       },
       "hero": {
         "title_a": "Eco-",
         "title_mark": "Tuning",
-        "subtitle": "Csökkentse üzemanyag-fogyasztását 8–12%-kal anélkül, hogy lemondana a vezetési élményről. Tökéletes megoldás sokat futott autókhoz és flottakezelőknek."
+        "subtitle": "Eco-kalibráció: a nyomatékcsúcs alacsonyabb fordulatra kerül, ami megfelelő vezetési stílus mellett csökkentheti a fogyasztást. A megtakarítás a használattól függ, százalékot nem garantálunk. Sokat futott autóknál és flottáknál érdemes megbeszélni."
       },
       "intro": {
         "heading": "Hogyan működik az Eco-Tuning?",
         "paragraphs": [
           "A fogyasztáscsökkentés (Eco-Tuning) koncepciója arra épül, hogy a motor maximális forgatónyomatékát alacsonyabb fordulatszám-tartományba toljuk el.",
-          "Mivel az autója hamarabb kezd el húzni, sokkal hamarabb válthat magasabb sebességfokozatba. A csökkentett átlagos fordulatszám kevesebb befecskendezési ciklust, ezáltal mérhető üzemanyag-megtakarítást jelent a mindennapi, vagy autópályás használat során."
+          "Mivel az autója hamarabb kezd el húzni, hamarabb válthat magasabb sebességfokozatba. A csökkentett átlagos fordulatszám kevesebb befecskendezési ciklust, ezáltal kevesebb üzemanyag-felhasználást jelenthet a mindennapi vagy autópályás használat során."
         ]
       },
       "features": [
         {
           "icon": "leaf",
-          "title": "8–12% megtakarítás",
-          "text": "Kevesebb elégetett üzemanyag 100 km-en."
+          "title": "Fogyasztás: használatfüggő",
+          "text": "A megtakarítás a használattól függ. Előtte-utána ugyanazon az útvonalon logoljuk."
         },
         {
           "icon": "gauge",
@@ -655,8 +693,8 @@
         },
         {
           "icon": "banknote",
-          "title": "Gyors megtérülés",
-          "text": "Nagy futásteljesítmény esetén hónapok alatt visszahozza az árát."
+          "title": "Megtérülés: egyedi becslés",
+          "text": "A megtérülést autónként, a futásteljesítmény alapján becsüljük meg."
         }
       ],
       "cta": {
@@ -667,86 +705,86 @@
     },
     "adblue": {
       "meta": {
-        "title": "AdBlue hiba szoftveres javítás és megoldás | Masinamágus",
-        "description": "Visszaszámláló megállt? SCR vagy NOx szenzor hiba? Végleges szoftveres megoldások AdBlue rendszer problémákra gyorsan és szakszerűen Kétbodonyban. (Zárt pályára)"
+        "title": "AdBlue-hiba, visszaszámláló – Kétbodony | Masinamágus",
+        "description": "Megállt a visszaszámláló? SCR- vagy NOx-érzékelő hiba? Először kiderítjük a hiba valódi okát, és megmondjuk a szabályos javítás útját. Kétbodony."
       },
       "hero": {
-        "title_a": "AdBlue hiba",
-        "title_mark": "szoftveres javítás",
-        "subtitle": "Megállt a visszaszámláló? NOx szenzor csere helyett nyújtunk végleges, szoftveres megoldást a letiltó AdBlue rendszerekre. Kizárólag zárt pályás (verseny) használatra!"
+        "title_a": "AdBlue-hiba:",
+        "title_mark": "hibakeresés és javítás",
+        "subtitle": "Megállt a visszaszámláló? Először megkeressük a hiba valódi okát (érzékelő, adagoló, szivattyú), és megmondjuk, mi a szabályos javítás útja."
       },
       "warning": {
-        "heading": "Figyelmeztetés: letiltás",
+        "heading": "Mit jelent a visszaszámláló?",
         "paragraphs": [
-          "A modern dízel autók esetén az SCR (AdBlue) rendszer meghibásodása – legyen az a szivattyú, a fűtőszál, vagy az NOx szenzor – elindít egy visszaszámlálót a műszerfalon (általában 800–1000 km). Amint ez eléri a nullát, a motor a hibakód törléséig vagy a javításig nem indítható újra."
+          "Ha az AdBlue-rendszer (SCR) hibát észlel – szivattyú, fűtés, NOx-érzékelő vagy rossz minőségű AdBlue –, a műszerfal visszaszámlálót indít, gyakran néhány száz kilométerről. Ha nullára ér, az autó leállítás után nem indul újra, amíg a hibát ki nem javítják. Ne várja meg: hívjon, amíg még tud menni."
         ]
       },
       "features": [
         {
           "icon": "wrench",
-          "title": "Végleges megoldás",
-          "text": "A motorvezérlő szoftverből szakszerűen inaktiváljuk az SCR rendszer logikáját, így soha többé nem okoz letiltást."
+          "title": "Először a hiba oka",
+          "text": "Kiolvassuk a hibakódokat, megvizsgáljuk az érzékelőt, az adagolót és a szivattyút, és megmondjuk, mi a szabályos javítás útja."
         },
         {
-          "icon": "banknote",
-          "title": "Költséghatékony",
-          "text": "A százezres, vagy akár milliós gyári alkatrészcsere helyett a szoftveres beavatkozás töredékébe kerül."
+          "icon": "alert",
+          "title": "Szoftveres módosítás – csak zárt pályára",
+          "text": "Az SCR-vezérlés a motorvezérlőben módosítható, kizárólag írásos nyilatkozat mellett (ÁSZF 6. pont). Közúti autóra ezt nem vállaljuk."
         }
       ],
       "cta": {
-        "heading": "Azonnali segítségre van szüksége?",
-        "text": "Ne várja meg a letiltást. Műhelyünk Kétbodonyban azonnali szoftveres megoldást kínál.",
-        "button": "Időpontfoglalás"
+        "heading": "Segítségre van szüksége?",
+        "text": "Hívjon, és előbb kiderítjük a hiba okát. Műhelyünk Kétbodonyban található; az árat a munka előtt megmondjuk.",
+        "button": "Diagnosztikai időpont"
       }
     },
     "dpfegr": {
       "meta": {
-        "title": "DPF és EGR szoftveres megoldások | Masinamágus",
-        "description": "Eltömődött a részecskeszűrő? Folyamatosan regenerál? Végleges szoftveres megoldás EGR szelep és DPF problémákra Kétbodonyban. (Zárt pályára)"
+        "title": "DPF és EGR szoftveres megoldások – Kétbodony | Masinamágus",
+        "description": "Eltömődött a részecskeszűrő? Folyamatosan regenerál? Először kiderítjük az okot, és megmondjuk a szabályos javítás útját. Kétbodony."
       },
       "hero": {
         "title_a": "DPF és EGR",
         "title_mark": "szoftveres megoldások",
-        "subtitle": "Végleges megoldás eltömődött részecskeszűrőkre és leragadt EGR szelepekre. Szakszerű szoftveres inaktiválás a megbízhatóságért. Kizárólag zárt pályás (verseny) használatra!"
+        "subtitle": "Eltömődött részecskeszűrő, leragadt EGR-szelep: először kiderítjük, javítható-e a gyári rendszer."
       },
       "intro": {
         "heading": "Mi a probléma a modern környezetvédelmi rendszerekkel?",
         "paragraphs": [
-          "A DPF (dízel részecskeszűrő) és az EGR (kipufogógáz-visszavezető) szelepek a városi, rövid távú használat során gyorsan eltömődnek korommal. A folyamatos regenerálási kísérletek gázolajat juttathatnak a motorolajba, ami drasztikus motorhibákhoz vezethet.",
-          "Amikor a Check Engine lámpa folyamatosan világít, és az autó „vészüzembe” kapcsol (nincs erő), a gyári alkatrészek cseréje csillagászati összegekbe kerülhet, ráadásul a hiba a használati mód miatt később újra előjöhet."
+          "A DPF (dízel részecskeszűrő) és az EGR (kipufogógáz-visszavezető) szelepek a városi, rövid távú használat során gyorsan eltömődnek korommal. A folyamatos regenerálási (kiégetési) kísérletek gázolajat juttathatnak a motorolajba, ami súlyos motorhibához vezethet.",
+          "Ha a DPF-lámpa ég és az autó vészüzembe kapcsol (nincs ereje), az ok lehet a szűrő, az érzékelő vagy egy cső is. Ezért először megnézzük, mi a valódi ok."
         ]
       },
       "features": [
         {
           "icon": "filter",
-          "title": "DPF kiiktatás (szoftver)",
-          "text": "A motorvezérlőben kikapcsoljuk a regenerálási ciklusokat és a nyomáskülönbség-szenzor monitorozását."
+          "title": "Először a hibafeltárás",
+          "text": "Megmérjük a koromterhelést és a nyomáskülönbséget, kiolvassuk a hibatárat, és megmondjuk, hogy a szűrő állapota alapján mi a szabályos javítás útja."
         },
         {
           "icon": "settings",
-          "title": "EGR lefalazás / zárás",
-          "text": "Szoftveresen zárt pozícióban rögzítjük az EGR szelepet, így csak tiszta, oxigéndús levegő jut a motorba (nincs több koromlerakódás a szívósorban)."
+          "title": "Szoftveres módosítás – csak zárt pályára",
+          "text": "A regenerálási ciklusok és az EGR-szelep vezérlése a motorvezérlőben módosítható, kizárólag írásos nyilatkozat mellett (ÁSZF 6. pont)."
         }
       ],
       "note": {
-        "heading": "Fontos mechanikai lépések",
-        "text": "A DPF szoftveres kikapcsolása csak akkor működik hibátlanul, ha azt a fizikai szűrőbetét eltávolítása kíséri. Az eltömődött szűrő a rendszerben hagyva extrém hőterhelést okoz a turbófeltöltőn."
+        "heading": "Fontos tudnivaló",
+        "text": "Közúton használt autónál a gyári rendszer szabályos javítása a járható út. Szoftveres módosítás előtt is hibafeltárás van, és az eredeti állapotot minden esetben archiváljuk."
       },
       "cta": {
-        "heading": "Elege van a Check Engine lámpából?",
-        "text": "Keresse műhelyünket Kétbodonyban a végleges szoftveres megoldásért.",
-        "button": "Időpontfoglalás"
+        "heading": "Először megnézzük, mi okozza a hibát",
+        "text": "Keresse műhelyünket Kétbodonyban: kiolvassuk a hibakódokat, és megmondjuk, mi a szabályos javítás útja.",
+        "button": "Diagnosztikai időpont"
       }
     },
     "vag": {
       "meta": {
-        "title": "VAG melegindítási hiba szoftveres orvoslása | Masinamágus",
-        "description": "Nehezen indul az 1.9 vagy 2.0 TDI melegen? A melegindítási probléma szoftveresen javítható, drága alkatrészcsere nélküli végleges megoldás Kétbodonyban."
+        "title": "VAG melegindítási hiba javítása – Kétbodony | Masinamágus",
+        "description": "Nehezen indul az 1.9 vagy 2.0 TDI melegen? Logolással megnézzük, hogy szoftveres korrekció szóba jön-e, vagy az önindító vagy az akkumulátor a hibás. Kétbodonyban."
       },
       "hero": {
         "title_a": "VAG melegindítás",
         "title_mark": "optimalizálása",
-        "subtitle": "Hidegen pöccre indul, de melegen csak hosszas tekeretés után röffen be a TDI? Ne cseréljen önindítót vagy akkumulátort, a hiba szoftveresen javítható."
+        "subtitle": "Hidegen pöccre indul, de melegen csak hosszas tekeretés után röffen be a TDI? Logolással megnézzük, hogy szoftveres korrekció szóba jön-e, vagy az önindító vagy az akkumulátor a hibás. Mielőtt önindítót vagy akkumulátort cserélne, érdemes ellenőriztetni."
       },
       "intro": {
         "heading": "Mi okozza a VAG csoportos melegindítási hibát?",
@@ -768,25 +806,25 @@
         },
         {
           "icon": "check",
-          "title": "Azonnali eredmény",
-          "text": "Az autó melegen is ugyanúgy „pöcc-röf” fog indulni, mint hidegen."
+          "title": "Várható javulás",
+          "text": "Ha a tünet illik, a meleg indítás javulhat; ezt élőadaton ellenőrizzük."
         }
       ],
       "cta": {
-        "heading": "Mentsen meg tízezreket a felesleges alkatrészcseréktől",
-        "text": "A szoftveres módosítás gyors és végleges megoldást jelent erre a típusazonos problémára.",
+        "heading": "Előbb a diagnózis, utána az alkatrészcsere vagy a szoftver",
+        "text": "A szoftveres módosítás akkor jön szóba, ha a hiba típusa illik a tünetre; ezt a logolás mutatja meg.",
         "button": "Árajánlatkérés a javításra"
       }
     },
     "coding": {
       "meta": {
-        "title": "BMW, Audi kódolás | Rejtett funkciók bekapcsolása | Masinamágus",
+        "title": "BMW, Audi kódolás – Kétbodony, Nyugat-Nógrád | Masinamágus",
         "description": "Aktiválja autója rejtett extráit. BMW, Audi, VW, Skoda szoftveres kódolás, Start-Stop kikapcsolás és kényelmi funkciók bekapcsolása."
       },
       "hero": {
         "title_a": "Kényelmi funkciók",
         "title_mark": "kódolása",
-        "subtitle": "Aktiválja autója rejtett extráit diagnosztikai csatlakozón (OBD) keresztül. Start-Stop kikapcsolás, videó menet közben, CarPlay aktiválás és egyéb kényelmi beállítások."
+        "subtitle": "Aktiválja autója rejtett extráit diagnosztikai csatlakozón (OBD) keresztül. Start-Stop beállítás, Video in Motion (a közúti használat a vezető felelőssége), CarPlay aktiválás és egyéb kényelmi beállítások."
       },
       "intro": {
         "heading": "Mik azok a rejtett funkciók?",
@@ -799,7 +837,7 @@
         {
           "icon": "power",
           "title": "Start-Stop memória",
-          "text": "Végleges kikapcsolás vagy az utolsó állapot megjegyzése a motor kímélése érdekében."
+          "text": "Az alapértelmezett állapot módosítása vagy az utolsó állapot megjegyzése (szoftverfrissítés után visszaállhat)."
         },
         {
           "icon": "phone_smart",
@@ -809,7 +847,7 @@
         {
           "icon": "monitor",
           "title": "Video in Motion",
-          "text": "Mozgó jármű esetén is engedélyezett videó és DVD lejátszás az utasok számára."
+          "text": "Videólejátszás menet közben a fejegységen. A közúti használat jogszerűsége a vezető felelőssége, és a KRESZ szerint a képernyő nem vonhatja el a vezető figyelmét; ezért csak zárt területen vagy az utas számára javasoljuk."
         }
       ],
       "cta": {
@@ -820,8 +858,8 @@
     },
     "nav": {
       "meta": {
-        "title": "Gyári navigáció és térkép frissítés | Masinamágus",
-        "description": "Legújabb térképek telepítése gyári fejegységekre. Audi MMI, BMW iDrive, VW Discover Media navigáció frissítés és szoftveres magyarítás Kétbodonyban."
+        "title": "Gyári navigáció és térkép frissítés – Kétbodony | Masinamágus",
+        "description": "Térképfrissítés gyári fejegységekre. Audi MMI, BMW iDrive, VW Discover Media navigáció frissítés és szoftveres magyarítás Kétbodonyban."
       },
       "hero": {
         "title_a": "Navigáció",
@@ -838,8 +876,8 @@
       "features": [
         {
           "icon": "map",
-          "title": "Legújabb térképek",
-          "text": "Full Európa adatbázis hivatalos forrásból (POI adatokkal, kamerákkal)."
+          "title": "Térképfrissítés",
+          "text": "A rendszer által támogatott térképadatbázis telepítése; a forrást és a verziót a megrendelés előtt egyeztetjük."
         },
         {
           "icon": "download",
@@ -869,7 +907,7 @@
   },
   "diagnostics": {
     "meta": {
-      "title": "Diagnosztika – kódolás, szerviz, karbantartás | Masinamágus",
+      "title": "Diagnosztika, kódolás – Kétbodony, Nyugat-Nógrád | Masinamágus",
       "description": "Műhelyi diagnosztika Kétbodonyon: OBD2- és haladó vezérolvasás, kódolás és rejtett funkciók, szervizműveletek, karbantartási ellenőrzések — OBDeleven és egyéb diagnosztikai eszközökkel."
     },
     "hero": {
@@ -915,13 +953,131 @@
       ]
     },
     "disclaimer": {
-      "title": "Amire figyelünk",
-      "text": "Egyes kódolások (pl. Video in Motion) közúton szürke zónásak lehetnek. Az ilyen műveleteket az ÁSZF 6.2 szerint, zárt pályás, K+F vagy hobbi célra végezzük; a közúti használat jogszerűsége a Megrendelő felelőssége. Az oldal nem bátorít jogsértő használatra."
+      "text": "Egyes kódolások (pl. Video in Motion) közúton korlátozottak vagy tiltottak lehetnek; a közúti használat jogszerűsége a vezető és a Megrendelő felelőssége."
     },
     "cta": {
       "title": "Kérdése van egy konkrét funkcióval kapcsolatban?",
       "lead": "Egyeztessen időpontot, és megnézzük, mi az, ami az autóján valóban elvégezhető.",
       "button": "Kérjen árajánlatot"
     }
+  },
+  "cta": {
+    "call": "Hívjon most",
+    "call_short": "Hívás",
+    "write": "Írásban kérek ajánlatot",
+    "quote_short": "Ajánlatkérés",
+    "callbar_label": "Gyors kapcsolat",
+    "call_hint": "Telefonon a leggyorsabb: pár perc alatt kiderül, mit tudunk kezdeni az autójával.",
+    "sms": "SMS-t írok"
+  },
+  "workshop": {
+    "only": "Csak a kétbodonyi műhelyben dolgozunk – az autót ide kell elhozni, kiszállás nincs."
+  },
+  "symptoms": {
+    "title_a": "Mi a baja",
+    "title_mark": "az autójának?",
+    "lead": "Válassza ki, mit tapasztal – megmondjuk, melyik területről van szó, és mi lesz az első lépés a műhelyben.",
+    "legend": "Mit tapasztal?",
+    "area_label": "Valószínű terület",
+    "action_label": "Mit csinálunk először",
+    "more": "Részletek erről",
+    "quote": "Időpontkérés ezzel a tünettel",
+    "disclaimer": "Tájékoztató jellegű iránymutatás – a pontos okot csak a műhelyi kiolvasás és ellenőrzés mondja meg.",
+    "area_diag": "Diagnosztika és hibakód-kiolvasás",
+    "items": {
+      "adblue": {
+        "label": "AdBlue-visszaszámláló, „indítás letiltva X km múlva”",
+        "explain": "A kipufogógáz-tisztító rendszer (SCR, amely AdBlue-t használ) tartós hibát észlelt – jellemzően a nitrogén-oxid-érzékelő (NOx-szenzor), az adagoló, a szivattyú vagy a fűtés miatt. A visszaszámláló lejárta után az autó nem indul újra.",
+        "action": "Először diagnosztika: kiolvassuk a hibakódokat, és a rendszert menet közbeni adatrögzítéssel (élőadattal) is megnézzük. Kiderítjük a valódi okot, és megmondjuk, mi a szabályos javítás útja. A szoftveres módosítás nem közúti megoldás (csak zárt pályás járműre – ÁSZF 6. pont)."
+      },
+      "dpf": {
+        "label": "DPF-lámpa (részecskeszűrő) ég, túl gyakori regenerálás",
+        "explain": "A részecskeszűrő (DPF) telítődött korommal, vagy a nyomáskülönbség-érzékelő ad hibás jelet. Rövid, városi utaknál gyakori, és a sikertelen kiégetés (regenerálás) a motorolajat is hígíthatja.",
+        "action": "Megmérjük a koromterhelést és a nyomáskülönbséget, kiolvassuk a hibatárat. Ha a szűrő menthető, azt javasoljuk. A szoftveres módosítás nem közúti megoldás (csak zárt pályás járműre – ÁSZF 6. pont)."
+      },
+      "limp": {
+        "label": "Vészüzem (védelmi mód), hirtelen teljesítményvesztés",
+        "explain": "A motorvezérlő védelmi módba kapcsolt, mert valamelyik érték kilógott a határokból – turbónyomás, levegőmennyiség, EGR vagy egy érzékelő hibája is lehet.",
+        "action": "Hibakód-kiolvasás és menet közbeni adatrögzítés (élőadat): addig nem nyúlunk a szoftverhez, amíg nem tudjuk, mi okozza."
+      },
+      "checkengine": {
+        "label": "Ég a motorhiba-lámpa, nem tudom, mi baja",
+        "explain": "A motorhiba-lámpa csak annyit jelez, hogy a vezérlő eltárolt egy hibát – a súlyossága a hibakódtól függ.",
+        "action": "Kiolvassuk az összes vezérlő hibatárát, és lefordítjuk emberi nyelvre: mi sürgős, mi várhat, mi volt csak egyszeri."
+      },
+      "hotstart": {
+        "label": "Melegen nehezen indul (VAG 1.9 / 2.0 TDI)",
+        "explain": "Hidegen jól indul, üzemmelegen csak hosszú tekerés után – ennél a motorcsaládnál ez gyakran szoftveresen javítható, de az önindító vagy az akkumulátor is lehet a hibás.",
+        "action": "Menet közbeni adatrögzítéssel (élőadaton) ellenőrizzük az indítási paramétereket, és ha a tünet illik, szoftveresen korrigáljuk – a gyári fájl archiválva marad. Mielőtt önindítót vagy akkumulátort cserélne, érdemes ellenőriztetni."
+      },
+      "power": {
+        "label": "Lomha az autó, több erőt szeretnék",
+        "explain": "A legtöbb gyári motorban van tartalék – ezt egyedi kalibrációval, a saját fájlból lehet kihozni, a gyári védelmi funkciók kikapcsolása nélkül.",
+        "action": "Előtte állapotfelmérés és élőadat-logolás: csak műszakilag rendben lévő autót módosítunk. Utána logolt ellenőrzés."
+      },
+      "fuel": {
+        "label": "Sokat fogyaszt, spórolni szeretnék",
+        "explain": "Eco-kalibrációval a nyomaték alacsonyabb fordulatra kerül, így ugyanaz a vezetés kevesebb üzemanyagból jön ki – a megtakarítás a használattól függ.",
+        "action": "Átbeszéljük, hogyan használja az autót, és ehhez igazítjuk a kalibrációt. A megtérülést a főoldali kalkulátorral előre megbecsülheti."
+      },
+      "coding": {
+        "label": "Rejtett funkciót kapcsolnék be",
+        "explain": "Sok kényelmi funkció gyárilag benne van a modulokban, csak le van tiltva – pl. tükörbehajtás, Needle Sweep (a műszerek indításkori végigfutása), digitális sebességkijelzés.",
+        "action": "Megnézzük, az Ön típusán és évjáratán mi érhető el – ez autónként eltér, ezért előre nem ígérünk konkrét listát."
+      },
+      "nav": {
+        "label": "Régi a térkép, vagy angol a menü",
+        "explain": "A gyári fejegységek (MMI, iDrive, Discover) térképe és firmware-e frissíthető, sok esetben a menü magyarítható.",
+        "action": "Kiolvassuk a fejegység verzióját, és megmondjuk, milyen frissítés és magyarítás érhető el hozzá."
+      }
+    },
+    "sms": "SMS-t küldök ezzel a tünettel",
+    "sms_body": "Üdvözlöm! Tünet: {symptom}. Autó (márka, típus, évjárat): "
+  },
+  "firstvisit": {
+    "title_a": "Első látogatás –",
+    "title_mark": "mire számítson?",
+    "lead": "A munka személyes, időpont-egyeztetéssel zajlik a kétbodonyi műhelyben. Így készüljön, és ennyi történik az autóval.",
+    "bring_title": "Mit hozzon magával",
+    "bring": {
+      "1": "Forgalmi engedély az autó azonosításához.",
+      "2": "Az autó kulcsa.",
+      "3": "A tünet leírása: mikor jelentkezik, mi előzte meg, ég-e figyelmeztető lámpa.",
+      "4": "Ha van: korábbi hibakód-kiolvasás vagy szervizpapírok."
+    },
+    "flow_title": "Hogyan zajlik",
+    "flow": {
+      "1": "Leadás: az autót személyesen hozza el a kétbodonyi műhelybe, előre egyeztetett időpontban.",
+      "2": "Kiolvasás: az autó saját fájlját kiolvassuk, és a gyári állapotot archiváljuk.",
+      "3": "Munka és ellenőrzés: a módosítás az Ön autójának fájljából készül, a végeredményt élőadatos ellenőrzéssel vizsgáljuk.",
+      "4": "Átadás: a legtöbb munka jellemzően 1–2 munkanap alatt elkészül."
+    },
+    "note": "A pontos időigény autótól és munkától függ; ezt az egyeztetéskor megmondjuk."
+  },
+  "route": {
+    "title_a": "Útvonal",
+    "title_mark": "Kétbodonyba",
+    "lead": "Válassza ki, honnan indul, és megnyitjuk a térképen az útvonalat a műhelyhez.",
+    "from_label": "Honnan indul?",
+    "open_map": "Megnyitás térképen",
+    "address_note": "Cím: 2655 Kétbodony, Rákóczi út 36. A műhelybe időpont-egyeztetéssel várjuk az autókat.",
+    "disclaimer": "Az útvonalat és az utazási időt a térképszolgáltató számítja; indulás előtt kérjük, telefonon egyeztessen.",
+    "cities": {
+      "budapest": "Budapest",
+      "vac": "Vác",
+      "godollo": "Gödöllő",
+      "hatvan": "Hatvan",
+      "balassagyarmat": "Balassagyarmat",
+      "szecseny": "Szécsény",
+      "salgotarjan": "Salgótarján",
+      "retsag": "Rétság",
+      "nagyoroszi": "Nagyoroszi",
+      "diosjeno": "Diósjenő",
+      "szob": "Szob"
+    }
+  },
+  "legal": {
+    "short_warning": "Csak zárt pályás, közúton nem használt járműre. Közúti használat esetén az üzembentartót bírság és a műszaki érvényesség elvesztése érheti.",
+    "short_link": "Részletek: ÁSZF 6. pont"
   }
 }

@@ -1,0 +1,24 @@
+# Masinamágus
+
+> Autós ECU-kalibrációs, chiptuning- és diagnosztikai műhely Kétbodonyban (2655 Kétbodony, Rákóczi út 36., Nógrád vármegye, Rétsági járás – Nyugat-Nógrád). Üzemeltető: Szabó Zsolt E.V.
+
+Egyetlen műhely van, Kétbodonyban. Csak műhelyi munkát végzünk, kiszállás nincs: az autót ide kell hozni, előzetes időpont-egyeztetéssel. Az ügyfelek Nyugat-Nógrádból, a Váci járásból és a környező településekről érkeznek.
+
+- Telefon: +36 20 246 8226 (elsődleges kapcsolatfelvétel, időpont-egyeztetés)
+- E-mail: info@masinamagus.hu
+- Árak nincsenek kiírva, egyedi ajánlat alapján dolgozunk.
+
+## Fő oldalak
+
+- [Főoldal](https://masinamagus.hu/): ECU-kalibráció, chiptuning és diagnosztika Kétbodonyban
+- [Szolgáltatások](https://masinamagus.hu/szolgaltatasok): a műhely szolgáltatásai
+- [Stage 1 chiptuning](https://masinamagus.hu/szolgaltatasok/chiptuning-stage-1)
+- [Eco-tuning, fogyasztáscsökkentés](https://masinamagus.hu/szolgaltatasok/eco-tuning-fogyasztascsokkentes)
+- [AdBlue-hiba, hibakeresés és javítás](https://masinamagus.hu/szolgaltatasok/adblue-szoftveres-javitas)
+- [VAG melegindítási hiba javítása](https://masinamagus.hu/szolgaltatasok/vag-meleginditas-javitas)
+- [BMW, Audi kódolás](https://masinamagus.hu/szolgaltatasok/bmw-audi-rejtett-funkciok-kodolas)
+- [Gyári navigáció és térkép frissítés](https://masinamagus.hu/szolgaltatasok/navigacio-terkep-frissites)
+- [Diagnosztika](https://masinamagus.hu/diagnosztika)
+- [Blog és tudástár](https://masinamagus.hu/blog)
+- [Szakszótár](https://masinamagus.hu/szakszotar)
+- [Kapcsolat és útvonaltervező](https://masinamagus.hu/kapcsolat)

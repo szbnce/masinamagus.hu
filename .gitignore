@@ -12,3 +12,6 @@ node_modules/
 # system
 .DS_Store
 npm-debug.log*
+
+# belső anyagok (árak, jegyzetek) — nem kerülhet a nyilvános repóba
+belso/

@@ -1,10 +1,27 @@
 /**
  * Megtérülés-kalkulátor — React-sziget (client:load).
- * Minden UI-szöveg az l10n rétegből (calc.* kulcsok), AGENTS.md.
+ * Minden UI-szöveg az l10n rétegből (calc.* kulcsok), AGENTS.md — az Astro-oldal
+ * adja át propként, így a teljes hu.arb nem kerül a böngészőbe.
  * A becslés a tapasztalati 5–15% közötti fogyasztáscsökkentésen alapul.
  */
 import { useMemo, useState } from 'react';
-import { t } from '../lib/l10n';
+
+/** A kalkulátor szövegei (calc.* l10n-kulcsok, a hívó oldal tölti ki t()-vel). */
+export interface CalcStrings {
+  consumption_label: string;
+  km_label: string;
+  fuel_label: string;
+  result_label: string;
+  result_none: string;
+  low_tag: string;
+  high_tag: string;
+  note: string;
+  cta: string;
+  unit_consumption: string;
+  unit_km: string;
+  unit_fuel: string;
+  currency: string;
+}
 
 interface NumberFieldProps {
   id: string;
@@ -42,7 +59,7 @@ function NumberField({ id, label, value, onChange, suffix, min, max, step }: Num
 
 const huNumber = new Intl.NumberFormat('hu-HU', { maximumFractionDigits: 0 });
 
-export default function SavingsCalc() {
+export default function SavingsCalc({ s }: { s: CalcStrings }) {
   const [consumption, setConsumption] = useState('7');
   const [km, setKm] = useState('15000');
   const [fuel, setFuel] = useState('650');
@@ -62,30 +79,30 @@ export default function SavingsCalc() {
       <div className="calc__fields">
         <NumberField
           id="calc-consumption"
-          label={t('calc.consumption_label')}
+          label={s.consumption_label}
           value={consumption}
           onChange={setConsumption}
-          suffix="l/100 km"
+          suffix={s.unit_consumption}
           min={1}
           max={40}
           step={0.1}
         />
         <NumberField
           id="calc-km"
-          label={t('calc.km_label')}
+          label={s.km_label}
           value={km}
           onChange={setKm}
-          suffix="km"
+          suffix={s.unit_km}
           min={0}
           max={200000}
           step={1000}
         />
         <NumberField
           id="calc-fuel"
-          label={t('calc.fuel_label')}
+          label={s.fuel_label}
           value={fuel}
           onChange={setFuel}
-          suffix="Ft/l"
+          suffix={s.unit_fuel}
           min={1}
           max={5000}
           step={10}
@@ -93,25 +110,25 @@ export default function SavingsCalc() {
       </div>
 
       <div className="calc__result" role="status" aria-live="polite">
-        <p className="calc__result-label">{t('calc.result_label')}</p>
+        <p className="calc__result-label">{s.result_label}</p>
         {result === null ? (
-          <p className="calc__result-none">{t('calc.result_none')}</p>
+          <p className="calc__result-none">{s.result_none}</p>
         ) : (
           <p className="calc__result-value mono">
             <span className="calc__range">
-              {huNumber.format(Math.round(result.low))} – {huNumber.format(Math.round(result.high))} Ft
+              {huNumber.format(Math.round(result.low))} – {huNumber.format(Math.round(result.high))} {s.currency}
             </span>
           </p>
         )}
         <p className="calc__tags mono">
-          <span className="calc__tag">{t('calc.low_tag')}</span>
-          <span className="calc__tag">{t('calc.high_tag')}</span>
+          <span className="calc__tag">{s.low_tag}</span>
+          <span className="calc__tag">{s.high_tag}</span>
         </p>
       </div>
 
-      <p className="calc__note">{t('calc.note')}</p>
+      <p className="calc__note">{s.note}</p>
       <a className="btn btn--primary" href="/kapcsolat">
-        {t('calc.cta')}
+        {s.cta}
       </a>
     </div>
   );

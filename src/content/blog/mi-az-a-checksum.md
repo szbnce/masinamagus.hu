@@ -1,14 +1,14 @@
 ---
-title: "Mi az a Checksum, és miért öli meg a motorvezérlőt a helytelen számítás?"
-description: "Fedezze fel, hogyan működik a motorvezérlő (ECU) belső matematikai ellenőrző mechanizmusa, és miért végzetes, ha egy 'parkolós tuner' nem ért a programozáshoz."
+title: "Mi az a Checksum, és miért tehet tönkre egy motorvezérlőt a helytelen számítás?"
+description: "Fedezze fel, hogyan működik a motorvezérlő (ECU) belső matematikai ellenőrző mechanizmusa, és miért végzetes, ha a szoftverírásnál nem számolják újra."
 category: "Tudástár"
 tags: ["Hex-kód", "Checksum", "ECU", "Motorvezérlő Flash"]
 author: "Szabó Bence"
 ---
 
-A chiptuning és az ECU (Engine Control Unit) szoftveres módosítása során az egyik legkritikusabb, ugyanakkor a laikus tunerek által leginkább figyelmen kívül hagyott tényező a **Checksum (Ellenőrzőösszeg)**.
+A chiptuning és az ECU (Engine Control Unit) szoftveres módosítása során az egyik legkritikusabb, ugyanakkor a hozzá nem értők által gyakran figyelmen kívül hagyott tényező a **Checksum (Ellenőrzőösszeg)**.
 
-Ebben a cikkben mérnöki szemmel boncolgatjuk, mi is ez pontosan, és miért válik "téglává" (használhatatlan fémhalmazzá) a motorvezérlő, ha a szoftverírás során hiba csúszik a gépezetbe.
+Ebben a cikkben megnézzük, mi is ez pontosan, és miért válik "téglává" (használhatatlan fémhalmazzá) a motorvezérlő, ha a szoftverírás során hiba csúszik a gépezetbe.
 
 ## Mi is az a Checksum?
 
@@ -19,16 +19,16 @@ Amikor ráadja a gyújtást, a processzor lepörgeti a saját kódját, újra ki
 - **Ha IGEN:** A motor indul.
 - **Ha NEM:** Immobilizer letilt, Check Engine, az autó nem indul el. Ezt hívjuk "téglásításnak" (bricking).
 
-## A "Parkolós Tunerek" Végzete
+## Mi történik, ha a checksum nincs újraszámolva?
 
-Mit csinál a szoftverfejlesztéshez nem értő laikus, amikor letölt egy kalóz fájlt a netről, vagy beleír a hex-térképbe, hogy 20 lóerővel többet préseljen ki a TDI-ből?
+Mi történik, ha valaki ismeretlen eredetű fájlt tölt le a netről, vagy beleír a hex-térképbe, hogy több teljesítményt érjen el a TDI-ből?
 
 Megváltoztatja a fájl tartalmát.
 De **elfelejti (vagy nem tudja) újraszámolni a Checksumot.**
 
 Nézzük meg ezt a Hex dump szintjén:
 
-```hexdump
+```text
 Címzett    00 01 02 03 04 05 06 07  08 09 0A 0B 0C 0D 0E 0F
 000A1000   FF FF FF FF 23 4A 1B 00  00 00 A4 F1 00 00 00 00
 000A1010   8B 45 [55] 3D 00 10 00 00  0F 84 12 01 00 00 8B 4D -> Eredeti nyomástérkép érték
@@ -38,7 +38,7 @@ Ha a tuner átírja a zölddel jelölt `[55]` (Hex) értéket mondjuk `[6A]`-ra 
 
 ## Hogyan csináljuk mi a Masinamágusnál?
 
-Mivel szoftverfejlesztői háttérrel rendelkezünk, mi nem vaktában "ütögetjük a billentyűzetet". Miután elkészítjük az egyedi optimalizált szoftvert (az Ön eredeti fájlja alapján), egy dedikált algoritmus segítségével **újraszámoljuk az összes érintett blokk ellenőrzőösszegét**.
+Mivel szoftverfejlesztői háttérrel rendelkezünk, mi nem vaktában "ütögetjük a billentyűzetet". Miután elkészítjük az egyedi optimalizált szoftvert (az autó saját, kiolvasott fájlja alapján), egy dedikált algoritmus segítségével **újraszámoljuk az összes érintett blokk ellenőrzőösszegét**.
 
 Pseudocode szinten így néz ki a validációs folyamatunk:
 
@@ -65,12 +65,12 @@ bool ValidateEcuFirmware(const std::vector<uint8_t>& firmwareMap) {
 }
 ```
 
-A fenti ellenőrző hurok gondoskodik róla, hogy az autója soha ne álljon meg letiltott motorvezérlővel egy frissítés után.
+A fenti ellenőrzés célja, hogy hibás checksumú fájl ne kerüljön az autóba.
 
 ## Konklúzió
 
-Az autó szoftveres optimalizálása (chiptuning) ma már színtiszta IT-szakterület. Ne bízza az autóját olyan "szakemberre", aki csak mechanikailag látja a járművet, de a szoftveres hátteret letöltött, ismeretlen eredetű (ne adj isten hibás checksummal rendelkező) fájlokkal próbálja megoldani.
+Az autó szoftveres optimalizálása (chiptuning) ma már színtiszta IT-szakterület. Érdemes rákérdezni, honnan származik a fájl, és hogyan történik a checksum-számítás.
 
-Válassza a mérnöki precizitást. Válassza a Masinamágust.
+Nálunk pontos, dokumentált munka készül.
 
 Kapcsolódó szolgáltatás: [Stage 1 Chiptuning](/szolgaltatasok/chiptuning-stage-1) – ahol a checksum-számítás is a folyamat része.

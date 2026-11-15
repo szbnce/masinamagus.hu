@@ -165,7 +165,7 @@ Kifejezett vizuális elutasítások (a világ maga utasítja vissza): a kategór
 - Verzál jelzőtábla-tipográfia (Oswald) a címekben, nyugodt törzsszöveg (Barlow), tabuláris monó (IBM Plex Mono) minden számnak
 - Egyszeri, súlyos leülés-animáció (`plate-settle`, stagger) + egyszeri zománcfény-átvonulás (`sheen-sweep`); `prefers-reduced-motion` alatt mindkettő kikapcsol
 - Tisztán tipografikus/CSS anyag: raszteres képanyag nélkül, kézzel szerkesztett SVG-ikonkészlet
-- A +36 70 303 1020 telefonszám a legnagyobb funkcionális elem (clamp(26px, 7.6vw, 72px) monó), közvetlenül a wordmark után
+- A +36 20 246 8226 telefonszám a legnagyobb funkcionális elem (clamp(26px, 7.6vw, 72px) monó), közvetlenül a wordmark után
 
 Képanyag-provenance: a szállító build egyetlen kép-assetje a `public/favicon.svg` — szerkesztett SVG (krém zománctábla + öntött „M" + oxblood elválasztó), a wm-zomanc wordmark-ból származtatva. Raszteres asset nincs (provenance: N/A). A `src/content/blogData.json` Unsplash-URL-jai egyetlen template-ben sem renderelődnek — nem szállító assetek.
 

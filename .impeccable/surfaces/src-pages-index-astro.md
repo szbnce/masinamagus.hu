@@ -13,7 +13,7 @@ A Masinamágus teljes új webhelye (Astro + React, statikus; GitHub Pages previe
 ## Audience, job, action, proof, constraints
 - Közönség: magyar autótulajdonosok, akik ECU-szervizt és chiptuningot keresnek, és óvakodnak a hangzatos ígéretektől.
 - Feladat: megértsék, mit csinál a műhely, mi a folyamat, és mi mérhető.
-- Cselekvés: árajánlatkérés vagy telefonhívás (+36 70 303 1020), időpont-egyeztetés.
+- Cselekvés: árajánlatkérés vagy telefonhívás (+36 20 246 8226), időpont-egyeztetés.
 - Bizonyíték: mért előtte-utána értékek (szintetikus demó, jelölve), a gyári fájl archiválása, a munkafolyamat lépései, az OBDeleven-képességek.
 - Kötések: minden UI-szöveg a hu.arb-ből, t()-vel; nincs kitalált ár, vélemény vagy garancia; DPF/EGR/SCR csak zárt pálya, K+F, hobby (ÁSZF 6.2); cookie-consent sáv + GDPR cookie-fejezet (GA4).
 
@@ -32,7 +32,7 @@ OWN-WORLD: Olaj-fekete fal (#211E1A) zománctáblákkal: a fő tábla törtfehé
 
 STORY: A látogató egy valódi műhely falát látja: ami ki van függesztve, az el van végezve. Elhiszi, hogy helyi, mért munka folyik itt, nem ígéretgyártás; cselekvése a telefonhívás vagy az árajánlatkérés.
 
-FIRST VIEWPORT: Teljes szélességű olaj-fekete fal. Balra nagy krém zománctábla: Masina‖mágus wordmark, egy sor szlogen, alatta a +36 70 303 1020 a lap legnagyobb elemeként. Jobbra négy kisebb tábla függőlegesen: chiptuning, eco-tuning, EGR/DPF oxblood tábla a zárt pályás záradékkal, AdBlue. Bal alul olajtégely-címke medál, jobb alul a krém CTA-tábla: „Kérjen árajánlatot" és „Szolgáltatások →". Aláírás-interakció és mozgásnyelv: a táblák súlyosan a falra ülnek — egyszeri, késleltetett blur→éles exponenciális ease-out, hover-en a tábla 2 px-t megemelkedik és a csavarok árnyékot vetnek; a zománcfény egyszer áthalad a fő táblán.
+FIRST VIEWPORT: Teljes szélességű olaj-fekete fal. Balra nagy krém zománctábla: Masina‖mágus wordmark, egy sor szlogen, alatta a +36 20 246 8226 a lap legnagyobb elemeként. Jobbra négy kisebb tábla függőlegesen: chiptuning, eco-tuning, EGR/DPF oxblood tábla a zárt pályás záradékkal, AdBlue. Bal alul olajtégely-címke medál, jobb alul a krém CTA-tábla: „Kérjen árajánlatot" és „Szolgáltatások →". Aláírás-interakció és mozgásnyelv: a táblák súlyosan a falra ülnek — egyszeri, késleltetett blur→éles exponenciális ease-out, hover-en a tábla 2 px-t megemelkedik és a csavarok árnyékot vetnek; a zománcfény egyszer áthalad a fő táblán.
 
 FORM: A forma a zománctábla-műhely — műhely-fali jelrendszer (zománctáblák és olajtégely-címkék); a rendezett hét jelölt listáján hetedik, a safer kéz harmadik helyezettje, a felhasználó választása. SEED REFERENCE: seed:c306336ecd135342.
 

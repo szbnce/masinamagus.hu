@@ -1,0 +1,34 @@
+---
+/**
+ * Helyi vonzáskörzet — szöveges szekció (nem linkfarm). Minden szöveg az l10n-ből.
+ */
+import Screws from './Screws.astro';
+import Icon from './Icon.astro';
+import { t } from '../lib/l10n';
+---
+
+<section class="section shell" aria-labelledby="local-area-h">
+  <div class="plate plate--cream local-area">
+    <Screws />
+    <h2 id="local-area-h">{t('home.localarea.title')}</h2>
+    <p>{t('home.localarea.lead')}</p>
+    <p>{t('home.localarea.towns_intro')} {t('home.localarea.towns')}</p>
+    <p class="local-area__note">{t('home.localarea.note')}</p>
+    <a class="btn btn--secondary" href="/kapcsolat#utvonal">
+      {t('home.localarea.cta')}
+      <Icon name="arrow-right" size={18} />
+    </a>
+  </div>
+</section>
+
+<style>
+  .local-area {
+    padding-block: clamp(28px, 4vw, 48px);
+  }
+  .local-area p {
+    max-width: 68ch;
+  }
+  .local-area__note {
+    font-weight: 600;
+  }
+</style>

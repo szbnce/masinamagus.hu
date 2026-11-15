@@ -1,10 +1,11 @@
 ---
 // Szolgáltatás-részletoldalak — tartalom a pages.* l10n-csoportokból.
-// DPF/EGR és AdBlue oldalakon a zárt pályás záradék vörös táblán jelenik meg.
+// DPF/EGR és AdBlue oldalakon a rövid jogi utalás (LegalNote) egyszer jelenik meg.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Screws from '../../components/Screws.astro';
 import Icon, { type IconName } from '../../components/Icon.astro';
 import CtaPlate from '../../components/CtaPlate.astro';
+import LegalNote from '../../components/LegalNote.astro';
 import { t, l10n } from '../../lib/l10n';
 import { services, type ServiceEntry } from '../../data/services';
 
@@ -53,9 +54,43 @@ interface Props {
 
 const { pageKey } = Astro.props;
 const content = pagesBundle[pageKey];
+
+const SITE = 'https://masinamagus.hu';
+const pageUrl = `${SITE}/szolgaltatasok/${Astro.params.slug}`;
+const pageName = `${content.hero.title_a} ${content.hero.title_mark}`.trim();
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: pageName,
+    description: content.meta.description,
+    url: pageUrl,
+    provider: {
+      '@type': 'AutoRepair',
+      name: t('site.name'),
+      url: SITE,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Rákóczi út 36.',
+        addressLocality: 'Kétbodony',
+        postalCode: '2655',
+        addressCountry: 'HU',
+      },
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('nav.home'), item: `${SITE}/` },
+      { '@type': 'ListItem', position: 2, name: t('nav.services'), item: `${SITE}/szolgaltatasok` },
+      { '@type': 'ListItem', position: 3, name: pageName, item: pageUrl },
+    ],
+  },
+];
 ---
 
-<BaseLayout title={content.meta.title} description={content.meta.description}>
+<BaseLayout title={content.meta.title} description={content.meta.description} jsonLd={jsonLd}>
   <header class="page-hero shell">
     <a class="page-hero__back" href="/szolgaltatasok">← {t('services.back_link')}</a>
     <h1>
@@ -125,7 +160,7 @@ const content = pagesBundle[pageKey];
           {content.warning.paragraphs.map((p) => (
             <p>{p}</p>
           ))}
-          <p class="warning-plate__clause">{t('footer.disclaimer')}</p>
+          <div class="warning-plate__clause"><LegalNote /></div>
         </div>
       </section>
     )
@@ -139,7 +174,7 @@ const content = pagesBundle[pageKey];
           <Icon name="filter" size={30} />
           <h2>{content.note.heading}</h2>
           <p>{content.note.text}</p>
-          <p class="note-plate__clause">{t('footer.disclaimer')}</p>
+          <div class="note-plate__clause"><LegalNote /></div>
         </div>
       </section>
     )
@@ -223,14 +258,10 @@ const content = pagesBundle[pageKey];
   }
   .warning-plate__clause,
   .note-plate__clause {
-    margin-top: 18px;
-    padding-top: 16px;
-    border-top: 2px solid rgba(239, 234, 216, 0.25);
-    font-size: 15px;
+    margin-top: 14px;
   }
   .note-plate__clause {
-    border-top-color: rgba(46, 42, 36, 0.2);
-    color: var(--cast-2) !important;
+    color: var(--cast-2);
   }
   .note-plate :global(.icon) {
     color: var(--oxblood);

@@ -1,0 +1,45 @@
+---
+/**
+ * Rövid, halk jogi utalás: egy sor, nem tábla. A teljes szöveg az ÁSZF 6. pontjában.
+ * A szín az öröklött szövegszínből jön, így sötét és világos háttéren is működik.
+ */
+import Icon from './Icon.astro';
+import { t } from '../lib/l10n';
+
+// A 6. pont automatikus Astro-címsor-azonosítója (src/content/official/ASZF.md)
+const ASZF_SECTION_6 = '/aszf#6-környezetvédelmi-és-hatósági-előírások';
+---
+
+<p class="legal-note">
+  <Icon name="alert" size={14} />
+  <span>
+    {t('legal.short_warning')}
+    <a href={ASZF_SECTION_6}>{t('legal.short_link')}</a>
+  </span>
+</p>
+
+<style>
+  .legal-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0;
+    max-width: none;
+    font-size: 13px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    text-transform: none;
+    color: inherit;
+    opacity: 0.72;
+  }
+  .legal-note :global(.icon) {
+    flex: none;
+    margin-top: 3px;
+  }
+  .legal-note a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    white-space: nowrap;
+  }
+</style>

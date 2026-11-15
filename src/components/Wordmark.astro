@@ -26,3 +26,11 @@ const { size = 'md', light = false, class: className = '' } = Astro.props;
 >
   <span>Masina</span><span class="wordmark__slot" aria-hidden="true"></span><span>mágus</span>
 </span>
+
+<style>
+  /* Nagy változat: a szülő konténer (pl. a főoldali hero-tábla) szélességéhez is igazodik,
+     így keskeny kijelzőn sem lóg ki. A szélesebb méretek változatlanok (a min() a clamp-et adja). */
+  .wordmark--xl {
+    font-size: min(clamp(44px, 5.6vw, 84px), 15.2cqw);
+  }
+</style>

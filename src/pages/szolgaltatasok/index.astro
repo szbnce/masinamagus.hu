@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Screws from '../../components/Screws.astro';
 import Icon, { type IconName } from '../../components/Icon.astro';
 import CtaPlate from '../../components/CtaPlate.astro';
+import SymptomPicker from '../../components/SymptomPicker.astro';
 import { t, l10n } from '../../lib/l10n';
 import { services } from '../../data/services';
 
@@ -57,6 +58,10 @@ const cards = services.map((s, i) => ({
         ))
       }
     </div>
+  </section>
+
+  <section class="section shell">
+    <SymptomPicker />
   </section>
 
   <section class="section shell">

@@ -1,0 +1,70 @@
+---
+/** „Első látogatás” — mit hozzon magával, hogyan zajlik. Minden szöveg: firstvisit.* (l10n). */
+import Screws from './Screws.astro';
+import { t } from '../lib/l10n';
+
+const bring = [1, 2, 3, 4].map((n) => t(`firstvisit.bring.${n}`));
+const flow = [1, 2, 3, 4].map((n) => t(`firstvisit.flow.${n}`));
+---
+
+<section class="section shell first-visit" aria-labelledby="first-visit-title">
+  <div class="plate plate--cream first-visit__plate">
+    <Screws />
+    <h2 id="first-visit-title">
+      {t('firstvisit.title_a')} <span class="first-visit__mark">{t('firstvisit.title_mark')}</span>
+    </h2>
+    <p class="first-visit__lead">{t('firstvisit.lead')}</p>
+    <div class="first-visit__cols">
+      <div>
+        <h3>{t('firstvisit.bring_title')}</h3>
+        <ul>{bring.map((x) => <li>{x}</li>)}</ul>
+      </div>
+      <div>
+        <h3>{t('firstvisit.flow_title')}</h3>
+        <ol>{flow.map((x) => <li>{x}</li>)}</ol>
+      </div>
+    </div>
+    <p class="first-visit__note">{t('firstvisit.note')}</p>
+  </div>
+</section>
+
+<style>
+  .first-visit {
+    padding-top: 0;
+  }
+  .first-visit__mark {
+    color: var(--oxblood);
+  }
+  .first-visit__lead {
+    color: var(--cast-2);
+    max-width: 62ch;
+  }
+  .first-visit__cols {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(18px, 3vw, 40px);
+    margin-top: 18px;
+  }
+  @media (max-width: 760px) {
+    .first-visit__cols {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  .first-visit h3 {
+    font-size: 19px;
+    margin: 0 0 10px;
+  }
+  .first-visit ul,
+  .first-visit ol {
+    margin: 0;
+    padding-left: 1.3em;
+    display: grid;
+    gap: 10px;
+    color: var(--cast);
+  }
+  .first-visit__note {
+    margin: 20px 0 0;
+    font-size: 15px;
+    color: var(--cast-2);
+  }
+</style>

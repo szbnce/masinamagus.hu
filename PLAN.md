@@ -17,7 +17,7 @@
 - **Célcsoport:** magyar magánszemély autótulajdonosok (AdBlue, DPF/EGR, VAG melegindítás, fogyasztás, teljesítmény, rejtett funkciók, navi). Flotta-eco-tuning: későbbi fázis, most ne vezesse a döntéseket.
 - **Hang:** „Mérünk, elemzünk, írunk. Nem tippelünk.” — mérnöki precizitás, 25 év gépészet + szoftverfejlesztés. A „nem futószalag", „nem sablonfájl" pozíció kötött.
 - **Kötött bizalom-ígéretek:** egyedi kalibráció az ügyfél saját kifájolt fájljából · gyári program örökösre archiválva, ingyenes visszaállítás · előtte-utána élőadatos mérés · 1–2 nap átfutás.
-- **Üzemeltető:** Szabó Zsolt E.V. / Masinamágus, 2655 Kétbodony, Rákóczi út 36. · +36 70 303 1020 · info@masinamagus.hu.
+- **Üzemeltető:** Szabó Zsolt E.V. / Masinamágus, 2655 Kétbodony, Rákóczi út 36. · +36 20 246 8226 · info@masinamagus.hu.
 - **Jogi keret (kötelező):** DPF/EGR/SCR szoftveres módosítás kizárólag zárt pályás/K+F célra, az ÁSZF 6.2 nyilatkozatával; az oldal nem bátoríthat jogsértő közúti használatra. A disclaimer minden releváns oldalon ott legyen.
 
 ## 2. Információbázis — honnan jön a tartalom

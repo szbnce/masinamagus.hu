@@ -27,7 +27,7 @@ A magyar ECU-piac egyetlen szereplője, amely az egyedi, az ügyfél saját kif�
 ## Operating Context
 
 - Műhely: 2655 Kétbodony, Rákóczi út 36. (Szabó Zsolt E.V. / Masinamágus). A munka személyes, időpontegyeztetéssel, a gépjármű leadásával történik (ÁSZF 5.4).
-- Értékesítés: nincs webshop, minden munka egyedi egyeztetéssel és árajánlattal jön létre (ÁSZF 4.3); az árajánlat 15 napig érvényes. Kapcsolat: űrlap (időpont-mezővel), telefon (+36 70 303 1020), e-mail (info@masinamagus.hu).
+- Értékesítés: nincs webshop, minden munka egyedi egyeztetéssel és árajánlattal jön létre (ÁSZF 4.3); az árajánlat 15 napig érvényes. Kapcsolat: űrlap (időpont-mezővel), telefon (+36 20 246 8226), e-mail (info@masinamagus.hu).
 - Díjazás iránya (megerősítve): valós, ECU-típus szerinti ársávok kerülnek közzétételre az `/arak` oldalon — a jelenlegi „Kérjen árajánlatot" helykitöltők átmenetiek.
 - Deploy: az új oldal leváltja a régit a masinamagus.hu domainen (GitHub Pages) — megerősítve: 2026-11-09.
 - Deploy-folyamat (döntés: 2026-11-09): a GitHub repót a felhasználó hozza létre és kezeli a saját fiókjában. A kész oldal előbb GitHub Pages preview URL-en készül el; a masinamagus.hu domain-átállás időpontjáról a felhasználó dönt.

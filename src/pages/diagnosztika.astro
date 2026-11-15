@@ -6,6 +6,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Screws from '../components/Screws.astro';
 import Icon, { type IconName } from '../components/Icon.astro';
 import { t, l10n } from '../lib/l10n';
+import { contact } from '../data/contact';
 
 interface Capability {
   title: string;
@@ -60,12 +61,7 @@ const groups: { key: string; data: Capability; icon: IconName; tone: string }[] 
   </section>
 
   <section class="section shell">
-    <div class="plate plate--red disclaimer-plate">
-      <Screws />
-      <Icon name="alert" size={32} />
-      <h2>{t('diagnostics.disclaimer.title')}</h2>
-      <p>{t('diagnostics.disclaimer.text')}</p>
-    </div>
+    <p class="diag-note">{t('diagnostics.disclaimer.text')}</p>
   </section>
 
   <section class="section shell">
@@ -73,7 +69,10 @@ const groups: { key: string; data: Capability; icon: IconName; tone: string }[] 
       <Screws />
       <h2>{t('diagnostics.cta.title')}</h2>
       <p>{t('diagnostics.cta.lead')}</p>
-      <a class="btn btn--primary" href="/kapcsolat">{t('diagnostics.cta.button')}</a>
+      <div class="cta-actions cta-actions--start">
+        <a class="btn btn--primary" href={contact.telHref}>{t('cta.call')}</a>
+        <a class="btn btn--secondary btn--on-cream" href="/kapcsolat">{t('diagnostics.cta.button')}</a>
+      </div>
     </div>
   </section>
 </BaseLayout>
@@ -138,15 +137,17 @@ const groups: { key: string; data: Capability; icon: IconName; tone: string }[] 
     flex: none;
   }
 
-  .disclaimer-plate :global(.icon),
   .cta-plate :global(.icon) {
     color: var(--brass);
     margin-bottom: 12px;
   }
-  .disclaimer-plate p {
-    color: rgba(239, 234, 216, 0.88);
+  .diag-note {
+    margin: 0;
     max-width: 72ch;
-    margin-bottom: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--parchment);
+    opacity: 0.8;
   }
 
   .cta-plate {

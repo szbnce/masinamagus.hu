@@ -11,7 +11,7 @@ Jelen Általános Szerződési Feltételek (a továbbiakban: ÁSZF) a **Masinam�
 - **Adószám:** [Az Ön adószáma]
 - **Nyilvántartási szám:** [Az Ön nyilvántartási száma]
 - **E-mail:** info@masinamagus.hu
-- **Telefonszám:** +36 70 303 1020
+- **Telefonszám:** +36 20 246 8226
 - **Honlap:** https://masinamagus.hu
 
 ## 2. Fogalmak
@@ -35,9 +35,18 @@ A Szolgáltató gépjárművek elektronikus vezérlőegységeinek (ECU) diagnosz
 - **5.4.** A Megrendelő köteles a gépjárművet a megbeszélt időpontban a Szolgáltató rendelkezésére bocsátani, illetve a munka elkészültét követően átvenni. Az átadás-átvétel tényét a felek rögzítik.
 
 ## 6. Környezetvédelmi és hatósági előírások
-- **6.1.** A Megrendelő kifejezett tudomásulvételét adja, hogy a környezetvédelmi rendszereket érintő módosítások (pl. DPF, EGR, SCR/AdBlue szoftveres kezelése) a gépjármű gyári emissziós értékeinek megváltozását eredményezik.
-- **6.2. Jognyilatkozat:** A fenti módosításokat a Szolgáltató kizárólag zárt pályás versenyzés, kutatás-fejlesztési cél vagy hobbi célú, közúti forgalmon kívüli használat céljából végzi el.
-- **6.3.** A gépjármű közúti forgalomban való részvétele a módosításokat követően jogszabályba ütközhet. Az ebből eredő hatósági jogkövetkezményekért, bírságokért vagy a műszaki vizsga sikertelenségéért a Szolgáltatót semmilyen felelősség nem terheli.
+
+**FONTOS FIGYELMEZTETÉS: A környezetvédelmi rendszereket (DPF, EGR, SCR/AdBlue) érintő szoftveres módosítást a Szolgáltató kizárólag közúti forgalmon kívüli, zárt pályás használatra szánt járművön, a jelen pontban foglalt feltételek teljesülése esetén vállalja. Az így módosított jármű közúti forgalomban nem használható. Közúti használat esetén a jármű műszaki vizsgán megbukhat, műszaki érvényessége megszűnhet, rendszáma és forgalmi engedélye bevonható, bírság szabható ki, és biztosítási, valamint garanciális jogok is elveszhetnek. A közúti használatért és minden ebből eredő következményért kizárólag a Megrendelő felel.**
+
+- **6.1. Hatály.** A jelen pont kizárólag a jármű környezetvédelmi rendszereit (DPF, EGR, SCR/AdBlue) érintő szoftveres módosításra vonatkozik. A módosítás a jármű típusjóváhagyás szerinti emissziós tulajdonságait megváltoztatja. A gyári rendszer javítására, tisztítására, alkatrészcseréjére és a diagnosztikára a jelen pont nem vonatkozik.
+- **6.2. Ki rendelheti meg.** A módosítást kizárólag az a Megrendelő rendelheti meg, akinek járműve (a) versenyjármű, (b) forgalomból kivont vagy ideiglenesen kivont jármű, (c) igazoltan kivitelre szánt jármű, vagy (d) igazolt kutatás-fejlesztési célú jármű, amelyet kizárólag zárt pályán használnak. A jármű nem vehet részt közúti forgalomban.
+- **6.3. Megrendelői nyilatkozat.** A munka megkezdése előtt a Megrendelő írásban nyilatkozik arról, hogy a járművet kizárólag közúti forgalmon kívül, zárt pályán használja, és csatolja a státuszt igazoló okmányt (pl. versenyengedély, hatósági kivonási igazolás, export-okmány, projektleírás). Nyilatkozat és igazoló okmány nélkül a Szolgáltató a módosítást nem végzi el.
+- **6.4. A jármű átvétele.** A jármű a Szolgáltató műhelyébe közúton kívüli módon (trélerrel, autószállítóval) érkezik, és onnan is így kerül elszállításra. Közúton, saját lábán érkezett vagy forgalomban lévő járművön a Szolgáltató a módosítást nem végzi el. Az érkezésről és az elszállításról a Szolgáltató fényképes feljegyzést készíthet.
+- **6.5. A munka megtagadása.** A Szolgáltató a munkát bármikor megtagadhatja, ha a nyilatkozat valóságtartalmához, az igazoló okmányokhoz vagy a jármű közúton kívüli használatához kétsége merül fel. Ebben az esetben díj nem jár, és a Szolgáltatót kártérítési kötelezettség nem terheli.
+- **6.6. Következmények közúti használat esetén.** A módosított jármű közúti használata esetén különösen a következők következhetnek be: sikertelen műszaki vizsga, a műszaki érvényesség megszűnése, a rendszám és a forgalmi engedély bevonása, bírság, a biztosítási fedezet csökkenése vagy megszűnése, valamint a gyártói és forgalmazói garancia elvesztése.
+- **6.7. A Megrendelő felelőssége.** A Megrendelő kizárólagosan felel a jármű felhasználásáért, a nyilatkozata és az igazoló okmányok valódiságáért, valamint azért, hogy a járművet közúti forgalomban nem használja, és harmadik személynek közúti használatra nem adja át. A Szolgáltató a jogszabályok által megengedett legteljesebb mértékben nem felel a jármű közúti használatából eredő bírságokért, hatósági jogkövetkezményekért és károkért; a Megrendelő köteles a Szolgáltatót az ilyen igényektől, valamint a valótlan nyilatkozatból eredő károktól és költségektől mentesíteni. A szándékosan vagy súlyos gondatlansággal okozott kárért, valamint az emberi élet, testi épség és egészség megsértésével okozott kárért fennálló felelősség nem zárható ki. Fogyasztó Megrendelővel szemben a jelen pont csak a fogyasztóvédelmi szabályok által megengedett mértékben alkalmazható. A Szolgáltató a valótlan nyilatkozat vagy a közúti használat esetén a szerződéstől azonnali hatállyal elállhat.
+- **6.8. Dokumentáció és megőrzés.** A Szolgáltató a Megrendelői nyilatkozatot, az igazoló okmányok másolatát, az érkezésről és elszállításról készült fényképeket, a munkalapot és az eredeti szoftver azonosítóját a teljesítéstől számított 5 évig, vita vagy hatósági eljárás esetén annak jogerős lezárásáig megőrzi (lásd az Adatkezelési Tájékoztatót).
+- **6.9. A gyári állapot visszaállítása.** A Megrendelő a jármű közúti forgalomba (újra) helyezése előtt köteles a gyári szoftverállapotot visszaállíttatni, és a szükséges hatósági eljárásokat lefolytatni. A gyári állapot visszaírásának feltételeit a 10.4 pont tartalmazza, feltétele, hogy a vezérlő műszakilag ép legyen, és az eredeti szoftver archivált állománya rendelkezésre álljon; a Szolgáltató a visszaírást a közúti használatra való alkalmasság garantálása nélkül végzi, ezt a hatósági eljárás állapítja meg.
 
 ## 7. Felelősségkorlátozás
 - **7.1.** A szoftveres optimalizálás során a motor teljesítménye és nyomatéka megnövekedhet, ami fokozott igénybevételt jelent a mechanikai egységek (különösen a turbófeltöltő, a tengelykapcsoló, a lendkerék és a befecskendező rendszer) számára.
@@ -60,7 +69,7 @@ A Szolgáltató gépjárművek elektronikus vezérlőegységeinek (ECU) diagnosz
 - **10.1.** A Szolgáltató az általa telepített szoftver kódjának integritására (működőképességére) élethosszig tartó szoftveres szavatosságot vállal.
 - **10.2.** A szavatosság nem terjed ki a gépjármű fizikai alkatrészeire, illetve a harmadik fél által végzett későbbi szoftveres módosításokból eredő hibákra.
 - **10.3.** Amennyiben a gépjármű szoftverét márkaszerviz vagy harmadik fél frissíti (felülírja), a Szolgáltató által végzett módosítások elvesznek. Ezen állapot helyreállítása újabb szolgáltatásnak minősül.
-- **10.4.** A Szolgáltató az eredeti, gyári szoftverállományt archiválja; kérésre a gépjármű gyári állapotba állítható vissza, amely szintén külön szolgáltatás.
+- **10.4.** A Szolgáltató az eredeti, gyári szoftverállományt archiválja; kérésre a gépjármű gyári állapotba állítható vissza (a 6.9 pont feltételei szerint). A visszaírás díjmentes, ha a vezérlőegység műszakilag ép és azon harmadik fél nem végzett beavatkozást; ellenkező esetben a szükséges munka díjáról a Szolgáltató előzetesen tájékoztatja a Megrendelőt.
 
 ## 11. Szerzői jogok
 A Szolgáltató által készített egyedi szoftvermegoldások, térképek és algoritmusok a Szolgáltató szellemi tulajdonát képezik. Azok másolása, visszafejtése vagy harmadik fél részére történő értékesítése jogi eljárást von maga után.
@@ -70,8 +79,7 @@ A honlap teljes tartalma – szövegek, blogbejegyzések, grafikai elemek, arcul
 ## 12. Panaszkezelés és jogorvoslat
 - **12.1.** A Megrendelő panaszát szóban vagy írásban (e-mail: info@masinamagus.hu, postacím: 2655 Kétbodony, Rákóczi út 36.) terjesztheti elő. A Szolgáltató az írásbeli panaszt 30 napon belül érdemben megválaszolja; elutasítás esetén indokol.
 - **12.2.** Fogyasztói jogvita esetén a Megrendelő a lakóhelye szerint illetékes fogyasztóvédelmi hatósághoz fordulhat.
-- **12.3.** A Szolgáltató székhelye szerint illetékes békéltető testülethez (Pest Vármegyei Békéltető Testület) fordulhat, amennyiben a panasz rendezése nem sikerült. A békéltető testület elérhetőségei: https://bekeltetes.hu
-- **12.4.** Az Európai Unióban lakóhellyel rendelkező fogyasztók az online vitarendezési platformhoz is fordulhatnak: https://ec.europa.eu/consumers/odr
+- **12.3.** Ha a panasz rendezése nem sikerült, a fogyasztó a Szolgáltató székhelye (2655 Kétbodony, Nógrád vármegye) szerint illetékes békéltető testülethez fordulhat. Ez a Borsod-Abaúj-Zemplén Vármegyei Békéltető Testület (a Borsod-Abaúj-Zemplén Vármegyei Kereskedelmi és Iparkamara mellett működik; illetékessége Borsod-Abaúj-Zemplén, Heves és Nógrád vármegyére terjed ki). Cím: 3525 Miskolc, Szentpáli u. 1.; telefon: +36 46 501 091, +36 46 501 090; e-mail: bekeltetes@bokik.hu; web: www.bekeltetes.borsodmegye.hu.
 
 ## 13. Adatkezelés és hírlevél
 - **13.1.** A Szolgáltató a szolgáltatás nyújtása során kezelt személyes adatokat az Adatkezelési Tájékoztatóban foglaltak szerint kezeli (https://masinamagus.hu/dokumentum/gdpr).

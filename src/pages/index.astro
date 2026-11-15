@@ -6,9 +6,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Wordmark from '../components/Wordmark.astro';
 import Screws from '../components/Screws.astro';
 import Icon, { type IconName } from '../components/Icon.astro';
-import SavingsCalc from '../components/SavingsCalc';
+import LocalArea from '../components/LocalArea.astro';
+import SymptomPicker from '../components/SymptomPicker.astro';
+import SavingsCalc, { type CalcStrings } from '../components/SavingsCalc';
 import { t, l10n } from '../lib/l10n';
 import { services } from '../data/services';
+import { contact } from '../data/contact';
 import blogData from '../content/blogData.json';
 
 interface TrustItem {
@@ -89,13 +92,33 @@ const stackFacts: Record<string, string> = {
 };
 
 const blogTeasers = blogData.slice(0, 3);
+
+// A kalkulátor szövegei propként mennek a React-szigetnek (a hu.arb nem kerül a kliensre).
+const calcKeys = [
+  'consumption_label', 'km_label', 'fuel_label', 'result_label', 'result_none', 'low_tag',
+  'high_tag', 'note', 'cta', 'unit_consumption', 'unit_km', 'unit_fuel', 'currency',
+] as const;
+const calcStrings = Object.fromEntries(calcKeys.map((k) => [k, t(`calc.${k}`)])) as unknown as CalcStrings;
+
+// FAQPage strukturált adat a faq.items tömbből
+const faqJsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: bundle.faq.items.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+];
 ---
 
-<BaseLayout title={t('home.meta.title')} description={t('home.meta.description')}>
+<BaseLayout title={t('home.meta.title')} description={t('home.meta.description')} jsonLd={faqJsonLd}>
   <!-- ============ ELSŐ KÉPERNYŐ ============ -->
   <section class="hero shell" aria-label={t('home.world.hero_h1')}>
     <div class="hero__grid">
-      <div class="hero__main plate plate--cream settle settle-1">
+      <div class="hero__main plate plate--cream">
         <Screws />
         <div class="sheen-sweep" aria-hidden="true"></div>
         <h1 class="hero__h1">
@@ -103,7 +126,7 @@ const blogTeasers = blogData.slice(0, 3);
           <span class="visually-hidden"> — {t('home.world.hero_h1')}</span>
         </h1>
         <p class="hero__slogan mono">{t('home.world.slogan')}</p>
-        <a class="hero__phone mono" href="tel:+36703031020">{t('footer.phone')}</a>
+        <a class="hero__phone mono" href={contact.telHref}>{t('footer.phone')}</a>
         <p class="hero__note mono">{t('home.world.note')}</p>
       </div>
 
@@ -139,13 +162,21 @@ const blogTeasers = blogData.slice(0, 3);
 
       <div class="hero__cta plate plate--cream settle settle-5">
         <Screws />
-        <a class="btn btn--primary" href="/kapcsolat">{t('home.world.cta_primary')}</a>
-        <a class="btn btn--secondary btn--on-cream" href="/szolgaltatasok">
+        <a class="btn btn--primary" href={contact.telHref}>
+          <Icon name="phone" size={22} />
+          {t('home.world.cta_primary')}
+        </a>
+        <a class="btn btn--secondary btn--on-cream" href="/kapcsolat">
           {t('home.world.cta_secondary')}
           <Icon name="arrow-right" size={20} />
         </a>
       </div>
     </div>
+  </section>
+
+  <!-- ============ TÜNETVÁLASZTÓ ============ -->
+  <section class="section shell" id="tunetek">
+    <SymptomPicker />
   </section>
 
   <!-- ============ BIZALOM-ÍGÉRETEK ============ -->
@@ -375,6 +406,21 @@ const blogTeasers = blogData.slice(0, 3);
       </a>
     </div>
 
+    <div class="plate plate--blue own-case">
+      <Screws />
+      <p class="plate__label own-case__label">{t('references.own_case.label')}</p>
+      <h3 class="own-case__title">{t('references.own_case.title')}</h3>
+      <p class="own-case__figures mono">
+        <span>{t('references.own_case.before')}</span>
+        <Icon name="arrow-right" size={22} />
+        <span class="own-case__after">{t('references.own_case.after')}</span>
+        <span class="own-case__delta">{t('references.own_case.delta')}</span>
+        <span class="own-case__delta">{t('references.own_case.delta_torque')}</span>
+      </p>
+      <p class="plate__fact">{t('references.own_case.text')}</p>
+      <p class="own-case__note mono">{t('references.own_case.note')}</p>
+    </div>
+
     <h3 class="reviews__title">{t('references.reviews_title')}</h3>
     <div class="plate-grid refs-reviews">
       {
@@ -399,7 +445,7 @@ const blogTeasers = blogData.slice(0, 3);
       <Screws />
       <h2>{t('calc.title')}</h2>
       <p class="section__lead">{t('calc.lead')}</p>
-      <SavingsCalc client:load />
+      <SavingsCalc client:visible s={calcStrings} />
     </div>
   </section>
 
@@ -453,6 +499,9 @@ const blogTeasers = blogData.slice(0, 3);
     </p>
   </section>
 
+  <!-- ============ HELYI VONZÁSKÖRZET ============ -->
+  <LocalArea />
+
   <!-- ============ KAPCSOLAT CTA ============ -->
   <section class="section shell">
     <div class="plate plate--red contact-cta">
@@ -461,12 +510,15 @@ const blogTeasers = blogData.slice(0, 3);
         {t('contact.title_a')}{' '}
         <span class="mark mark--light">{t('contact.title_mark')}</span>
       </h2>
-      <p class="contact-cta__lead">{t('contact.lead')}</p>
-      <a class="contact-cta__phone mono" href="tel:+36703031020">{t('footer.phone')}</a>
+      <p class="contact-cta__lead">{t('cta.call_hint')} {t('workshop.only')}</p>
+      <a class="contact-cta__phone mono" href={contact.telHref}>{t('footer.phone')}</a>
       <div class="contact-cta__actions">
-        <a class="btn btn--primary" href="/kapcsolat">{t('home.world.cta_primary')}</a>
-        <a class="btn btn--secondary" href="mailto:info@masinamagus.hu">
-          {t('footer.email')}
+        <a class="btn btn--primary" href={contact.telHref}>
+          <Icon name="phone" size={20} />
+          {t('cta.call')}
+        </a>
+        <a class="btn btn--secondary" href="/kapcsolat">
+          {t('cta.write')}
           <Icon name="arrow-right" size={18} />
         </a>
       </div>
@@ -490,6 +542,7 @@ const blogTeasers = blogData.slice(0, 3);
   }
   .hero__main {
     grid-area: main;
+    container-type: inline-size;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -562,7 +615,8 @@ const blogTeasers = blogData.slice(0, 3);
   .hero__phone {
     display: inline-block;
     margin: 18px 0 0;
-    font-size: clamp(26px, 7.6vw, 72px);
+    /* a tábla szélességéhez méretezve, hogy a 15 karakteres szám soha ne lógjon ki */
+    font-size: clamp(24px, 10.5cqi, 72px);
     font-weight: 600;
     letter-spacing: 0.01em;
     line-height: 1;
@@ -848,6 +902,45 @@ const blogTeasers = blogData.slice(0, 3);
     color: var(--oxblood);
   }
 
+  .own-case {
+    margin-top: clamp(16px, 2vw, 26px);
+  }
+  .own-case__label {
+    margin: 0 0 6px;
+    color: var(--brass);
+  }
+  .own-case__title {
+    margin: 0 0 14px;
+    font-size: clamp(22px, 2.2vw, 30px);
+  }
+  .own-case__figures {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    margin: 0 0 14px;
+    font-size: clamp(26px, 3vw, 40px);
+    font-weight: 600;
+  }
+  .own-case__figures :global(.icon) {
+    color: var(--brass);
+  }
+  .own-case__after {
+    color: var(--brass);
+  }
+  .own-case__delta {
+    font-size: 0.55em;
+    padding: 0.2em 0.6em;
+    border: 2px solid var(--brass);
+    border-radius: 6px;
+    color: var(--on-dark);
+  }
+  .own-case__note {
+    margin: 12px 0 0;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--parchment);
+  }
   .reviews__title {
     margin: clamp(30px, 4vw, 46px) 0 clamp(14px, 1.8vw, 22px);
     font-size: clamp(21px, 2vw, 28px);

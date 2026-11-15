@@ -1,0 +1,93 @@
+---
+/** „Útvonal Kétbodonyba” — kiindulóváros → Google Maps útvonal új lapon. Szöveg: route.* (l10n). */
+import Screws from './Screws.astro';
+import Icon from './Icon.astro';
+import { t } from '../lib/l10n';
+import { routeCities } from '../data/routeCities';
+import { mapsDestinationHref, mapsRouteBase } from '../data/contact';
+
+const cities = routeCities.map((c) => ({ ...c, label: t(`route.cities.${c.id}`) }));
+---
+
+<section id="utvonal" class="section shell route" aria-labelledby="route-title" data-route data-base={mapsRouteBase}>
+  <div class="plate plate--blue route__plate">
+    <Screws />
+    <Icon name="map" size={28} />
+    <h2 id="route-title">
+      {t('route.title_a')} <span class="route__mark">{t('route.title_mark')}</span>
+    </h2>
+    <p class="route__lead">{t('route.lead')}</p>
+    <p class="route__label" id="route-from-label">{t('route.from_label')}</p>
+    <div class="route__cities" role="group" aria-labelledby="route-from-label">
+      {
+        cities.map((c) => (
+          <a
+            class="btn btn--secondary route__city"
+            href={`${mapsRouteBase}&origin=${encodeURIComponent(c.query)}`}
+            target="_blank"
+            rel="noopener"
+            data-route-city={c.id}
+          >
+            {c.label}
+          </a>
+        ))
+      }
+    </div>
+    <div class="cta-actions cta-actions--start route__actions">
+      <a class="btn btn--primary" href={mapsDestinationHref} target="_blank" rel="noopener">
+        <Icon name="pin" size={20} />
+        {t('route.open_map')}
+      </a>
+    </div>
+    <p class="route__note">{t('route.address_note')}</p>
+    <p class="route__note">{t('route.disclaimer')}</p>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-route]').forEach((root) => {
+    root.querySelectorAll<HTMLAnchorElement>('[data-route-city]').forEach((a) => {
+      a.addEventListener('click', () => {
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        w.gtag?.('event', 'route_click', { origin: a.dataset.routeCity ?? '' });
+      });
+    });
+  });
+</script>
+
+<style>
+  .route {
+    padding-top: 0;
+  }
+  .route :global(.icon) {
+    color: var(--brass);
+  }
+  .route__mark {
+    color: var(--brass);
+  }
+  .route__lead {
+    color: rgba(239, 234, 216, 0.9);
+    max-width: 62ch;
+  }
+  .route__label {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin: 18px 0 8px;
+  }
+  .route__cities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+  }
+  .route__actions {
+    margin-top: 22px;
+  }
+  .route__note {
+    margin: 14px 0 0;
+    font-size: 15px;
+    color: rgba(239, 234, 216, 0.8);
+  }
+</style>

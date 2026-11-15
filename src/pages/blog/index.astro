@@ -2,7 +2,7 @@
 // Blog lista + hírlevél-szekció (jelenleg mailto — provider később dől el).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Screws from '../../components/Screws.astro';
-import Icon from '../../components/Icon.astro';
+import { contact } from '../../data/contact';
 import { t } from '../../lib/l10n';
 import blogData from '../../content/blogData.json';
 
@@ -47,7 +47,7 @@ const posts = blogData;
         class="newsletter-form"
         id="newsletter-form"
         data-subject={t('newsletter.mail_subject')}
-        data-mailto="info@masinamagus.hu"
+        data-mailto={contact.email}
       >
         <div class="newsletter-form__row">
           <label for="newsletter-email">{t('newsletter.email_label')}</label>
@@ -84,7 +84,10 @@ const posts = blogData;
       <Screws />
       <h2>{t('blog.cta.heading')}</h2>
       <p>{t('blog.cta.text')}</p>
-      <a class="btn btn--primary" href="/kapcsolat">{t('blog.cta.button')}</a>
+      <div class="cta-actions cta-actions--start">
+        <a class="btn btn--primary" href={contact.telHref}>{t('cta.call')}</a>
+        <a class="btn btn--secondary" href="/kapcsolat">{t('blog.cta.button')}</a>
+      </div>
     </div>
   </section>
 </BaseLayout>
