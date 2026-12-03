@@ -11,6 +11,19 @@ export const contact = {
   mailtoHref: 'mailto:info@masinamagus.hu',
 } as const;
 
+/**
+ * A vállalkozás állandó schema.org-azonosítója. Minden oldal erre hivatkozik,
+ * így a Google egyetlen entitásként köti össze (és a Cégprofillal is).
+ */
+export const businessId = 'https://masinamagus.hu/#business';
+
+/**
+ * Külső profilok (schema.org `sameAs`). Ide kerül a Google Cégprofil linkje,
+ * amint a profil hitelesítve van (Térkép → Megosztás → link másolása),
+ * illetve más valódi, saját profil (pl. Facebook-oldal). Üresen nem kerül a schemába.
+ */
+export const profileLinks: string[] = [];
+
 /** SMS-link előtöltött szöveggel (iOS-en és Androidon is működő `?&body=` forma). */
 export const smsHref = (body: string): string =>
   `sms:+36202468226?&body=${encodeURIComponent(body)}`;

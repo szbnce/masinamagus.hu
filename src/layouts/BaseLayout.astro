@@ -5,7 +5,7 @@ import '../styles/global.css';
 import { t } from '../lib/l10n';
 import { nav } from '../data/nav';
 import { services } from '../data/services';
-import { contact, mapsDestinationHref } from '../data/contact';
+import { contact, mapsDestinationHref, businessId, profileLinks } from '../data/contact';
 import { serviceArea, workshopGeo, workshopRegion } from '../data/serviceArea';
 import Wordmark from '../components/Wordmark.astro';
 import Icon from '../components/Icon.astro';
@@ -31,8 +31,10 @@ const canonicalUrl = `${SITE}${currentPath === '/' ? '/' : currentPath}`;
 const orgJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'AutoRepair',
+  '@id': businessId,
   name: t('site.name'),
   url: SITE,
+  ...(profileLinks.length > 0 && { sameAs: profileLinks }),
   telephone: contact.telSchema,
   email: contact.email,
   description: t('site.tagline'),

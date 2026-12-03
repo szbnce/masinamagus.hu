@@ -8,6 +8,7 @@ import CtaPlate from '../../components/CtaPlate.astro';
 import LegalNote from '../../components/LegalNote.astro';
 import { t, l10n } from '../../lib/l10n';
 import { services, type ServiceEntry } from '../../data/services';
+import { businessId } from '../../data/contact';
 
 interface Feature {
   icon: string;
@@ -65,18 +66,8 @@ const jsonLd = [
     name: pageName,
     description: content.meta.description,
     url: pageUrl,
-    provider: {
-      '@type': 'AutoRepair',
-      name: t('site.name'),
-      url: SITE,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Rákóczi út 36.',
-        addressLocality: 'Kétbodony',
-        postalCode: '2655',
-        addressCountry: 'HU',
-      },
-    },
+    // A teljes AutoRepair-adat a BaseLayout-ban él; itt csak hivatkozunk rá.
+    provider: { '@type': 'AutoRepair', '@id': businessId, name: t('site.name'), url: SITE },
   },
   {
     '@context': 'https://schema.org',
