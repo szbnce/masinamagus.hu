@@ -17,7 +17,7 @@ Egyetlen műhely van, Kétbodonyban. Csak műhelyi munkát végzünk, kiszállá
 - [AdBlue-hiba, hibakeresés és javítás](https://masinamagus.hu/szolgaltatasok/adblue-szoftveres-javitas)
 - [VAG melegindítási hiba javítása](https://masinamagus.hu/szolgaltatasok/vag-meleginditas-javitas)
 - [BMW, Audi kódolás](https://masinamagus.hu/szolgaltatasok/bmw-audi-rejtett-funkciok-kodolas)
-- [Gyári navigáció és térkép frissítés](https://masinamagus.hu/szolgaltatasok/navigacio-terkep-frissites)
+- [Gyári navigáció és térkép frissítés](https://masinamagus.hu/szolgaltatasok/navigacio-terkep-frissites): Renault Carminat TomTom, Renault/Dacia MediaNav, SD-kártyás VW, Skoda, Seat navigációk
 - [Diagnosztika](https://masinamagus.hu/diagnosztika)
 - [Blog és tudástár](https://masinamagus.hu/blog)
 - [Szakszótár](https://masinamagus.hu/szakszotar)

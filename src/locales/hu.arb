@@ -49,7 +49,7 @@
       "title": "Kódolás & rejtett funkciók (BMW, Audi, VW, Skoda)"
     },
     "nav": {
-      "title": "Navigáció & térképfrissítés (MMI, iDrive, Discover)"
+      "title": "Navigáció & térképfrissítés (Renault, Dacia, VW-csoport)"
     },
     "kicker": "01 / Szolgáltatások",
     "title": "Amit a motorháztető alatt",
@@ -91,13 +91,13 @@
       {
         "icon": "code",
         "title": "Kódolás & rejtett funkciók",
-        "description": "Start-Stop memória, CarPlay, Video in Motion (közúti használata a vezető felelőssége) és további kényelmi funkciók BMW, Audi, VW, Skoda modellekben.",
+        "description": "Start-Stop memória, Video in Motion (közúti használata a vezető felelőssége), adaptációk és további kényelmi funkciók BMW, Audi, VW, Skoda modellekben.",
         "slug": "/szolgaltatasok/bmw-audi-rejtett-funkciok-kodolas"
       },
       {
         "icon": "map",
         "title": "Navigáció & térképfrissítés",
-        "description": "Gyári MMI, iDrive és Discover rendszerek térkép- és firmware-frissítése, magyarítással – a rendszer által támogatott verzióra.",
+        "description": "Renault Carminat TomTom, Renault/Dacia MediaNav és az SD-kártyás VW, Skoda, Seat navigációk frissítése hivatalos térképpel.",
         "slug": "/szolgaltatasok/navigacio-terkep-frissites"
       }
     ]
@@ -330,7 +330,7 @@
       },
       {
         "q": "Hol található a műhely?",
-        "a": "2655 Kétbodony, Rákóczi út 36. Balassagyarmattól ~15 percre, Váctól ~35 percre – forgalmi dugók nélkül."
+        "a": "2655 Kétbodony, Rákóczi út 36. Autóval Balassagyarmatról kb. 25, Vácról kb. 35–40 perc, városi dugók nélkül."
       },
       {
         "q": "Közúton használom az autót, és AdBlue/DPF hibás. Mit tudnak tenni?",
@@ -659,7 +659,7 @@
       },
       "cta": {
         "heading": "Kíváncsi, mit tud az Ön autója?",
-        "text": "Műhelyünk Kétbodonyban található, így Balassagyarmatról (15 perc) és Vácról (35 perc) is gyorsan, forgalmi dugók nélkül megközelíthető.",
+        "text": "Műhelyünk Kétbodonyban található, így Balassagyarmatról (kb. 25 perc) és Vácról (kb. 35–40 perc) is városi dugók nélkül megközelíthető.",
         "button": "Árajánlatkérés az Ön autójára"
       }
     },
@@ -824,13 +824,13 @@
       "hero": {
         "title_a": "Kényelmi funkciók",
         "title_mark": "kódolása",
-        "subtitle": "Aktiválja autója rejtett extráit diagnosztikai csatlakozón (OBD) keresztül. Start-Stop beállítás, Video in Motion (a közúti használat a vezető felelőssége), CarPlay aktiválás és egyéb kényelmi beállítások."
+        "subtitle": "Aktiválja autója rejtett extráit diagnosztikai csatlakozón (OBD) keresztül. Start-Stop memória, Video in Motion (a közúti használat a vezető felelőssége), adaptációk és egyéb kényelmi beállítások."
       },
       "intro": {
         "heading": "Mik azok a rejtett funkciók?",
         "paragraphs": [
           "A modern autók elektronikai moduljai (BMW, Audi, Volkswagen, Skoda, stb.) rengeteg olyan funkciót tartalmaznak, melyeket a gyárban szoftveresen letiltottak vagy egyszerűen nem rendeltek meg az első vásárláskor.",
-          "Diagnosztikai szoftvereink segítségével ezeket a funkciókat fizikai megbontás nélkül, a vezérlőegységek kódolásával (parametrizálásával) tudjuk bekapcsolni vagy kikapcsolni az igényei szerint."
+          "Ezeket a funkciókat fizikai megbontás nélkül, a vezérlőegységek kódolásával és adaptációjával (a gyári beállítások értékeinek átírásával) tudjuk bekapcsolni, kikapcsolni vagy átállítani az igényei szerint. Előtte a gyári beállítást mindig elmentjük, így bármikor visszaállítható."
         ]
       },
       "features": [
@@ -841,8 +841,8 @@
         },
         {
           "icon": "phone_smart",
-          "title": "CarPlay / Android Auto",
-          "text": "Okostelefon tükrözés aktiválása a gyári infotainment (fejegység) rendszeren."
+          "title": "CarPlay bővítések",
+          "text": "Egyes típusoknál a vezeték nélküli CarPlay vagy a CarPlay bekapcsolása, ha a gyári fejegység hardveresen támogatja. Hogy az Ön autóján elérhető-e, azt a kiolvasás után megmondjuk."
         },
         {
           "icon": "monitor",
@@ -859,40 +859,40 @@
     "nav": {
       "meta": {
         "title": "Gyári navigáció és térkép frissítés – Kétbodony | Masinamágus",
-        "description": "Térképfrissítés gyári fejegységekre. Audi MMI, BMW iDrive, VW Discover Media navigáció frissítés és szoftveres magyarítás Kétbodonyban."
+        "description": "Gyári navigáció frissítése hivatalos térképpel Kétbodonyban: Renault Carminat TomTom, Renault és Dacia MediaNav, VW Discover Media, Skoda Amundsen, Seat SD-kártyás navigáció."
       },
       "hero": {
         "title_a": "Navigáció",
         "title_mark": "frissítés",
-        "subtitle": "Új elkerülők, megváltozott sebességhatárok? Ne hagyja, hogy a gyári fejegység a semmibe vezesse. Gyári prémium rendszerek (MMI, iDrive, Discover) szoftverítése."
+        "subtitle": "Új elkerülők, körforgalmak, megváltozott sebességhatárok? Renault, Dacia és VW-csoportos gyári navigációkat frissítünk hivatalos térképpel."
       },
       "intro": {
-        "heading": "Miért érdemes a gyári navigációt frissíteni?",
+        "heading": "Milyen navigációkat frissítünk?",
         "paragraphs": [
-          "Habár sokan használnak telefont a navigáláshoz, a prémium kategóriás autók (Audi, BMW, Mercedes) Head-Up Display (szélvédőre vetített kijelző) funkciói és a digitális műszerfal (Virtual Cockpit) iránytűi kizárólag a gyári navigáció adatbázisával működnek együtt.",
-          "A legújabb európai térképek telepítésével a gyári rendszer újra pontos és megbízható lesz, ráadásul a szoftverfrissítések gyakran a fejegység általános gyorsaságát (Bluetooth stabilitás, rádióvétel) is javítják."
+          "Renault Carminat TomTom – jellemzően a 2009–2013 közötti Renault-modellekben (pl. Megane III, Scénic III). Renault és Dacia MediaNav – pl. Duster, Sandero, Logan, Clio IV, Captur. Az SD-kártyás VW-csoportos rendszerek: VW Discover Media, Skoda Amundsen és Seat navigáció.",
+          "Mindegyiknél a gyártó hivatalos térképét telepítjük, és előtte mentést készítünk a meglévő adatokról. Ha az Ön rendszere nincs a listán, hívjon: megmondjuk, frissíthető-e nálunk."
         ]
       },
       "features": [
         {
           "icon": "map",
           "title": "Térképfrissítés",
-          "text": "A rendszer által támogatott térképadatbázis telepítése; a forrást és a verziót a megrendelés előtt egyeztetjük."
+          "text": "A gyártó által kiadott legfrissebb hivatalos térkép telepítése. A térkép árát és verzióját a munka előtt megmondjuk."
         },
         {
           "icon": "download",
-          "title": "Firmware frissítés",
-          "text": "A teljes fejegység vezérlőszoftverének (firmware) naprakészre frissítése az optimális, stabil működésért."
+          "title": "Rendszerszoftver frissítése",
+          "text": "Ha a gyártó kiadott hozzá hivatalos szoftverfrissítést, azt is feltelepítjük a térképpel együtt."
         },
         {
           "icon": "languages",
-          "title": "Magyar nyelv",
-          "text": "Külföldről behozott, nem magyar nyelvű rendszerek teljes magyarítása (hang + menü)."
+          "title": "Magyar menü és hang",
+          "text": "Ha a rendszer szoftvere tartalmazza a magyar nyelvet, beállítjuk a magyar menüt és a magyar hangot. Hogy az Ön fejegységén elérhető-e, azt a verzió kiolvasása után megmondjuk."
         }
       ],
       "cta": {
-        "heading": "Tegye újra értékessé a gyári rendszert.",
-        "text": "A frissítés időtartama a letöltendő adat mennyiségétől függ (általában 1–2 óra). Kérjen online időpontot.",
+        "heading": "Frissítse a gyári navigációt.",
+        "text": "A frissítés jellemzően 1–2 óra, főként a letöltés miatt. Hívjon, vagy írja meg az autó típusát és évjáratát, és megmondjuk, mi érhető el hozzá.",
         "button": "Frissítés igénylése"
       }
     }
@@ -908,48 +908,46 @@
   "diagnostics": {
     "meta": {
       "title": "Diagnosztika, kódolás – Kétbodony, Nyugat-Nógrád | Masinamágus",
-      "description": "Műhelyi diagnosztika Kétbodonyon: OBD2- és haladó vezérolvasás, kódolás és rejtett funkciók, szervizműveletek, karbantartási ellenőrzések — OBDeleven és egyéb diagnosztikai eszközökkel."
+      "description": "Műhelyi diagnosztika Kétbodonyban: hibakód-kiolvasás az összes vezérlőből, kódolás és adaptációk, rejtett funkciók bekapcsolása, szervizműveletek és műszaki vizsga előtti ellenőrzés."
     },
     "hero": {
-      "title": "Diagnosztika: kódolás, szerviz, karbantartás",
-      "lead": "A műhelyben diagnosztikai eszközökkel — köztük az OBDeleven-nel — végzünk kódolást, szervizműveleteket, hibafeltárást és karbantartási ellenőrzéseket. Az alábbi lista az eszközök hivatalos képességlistájáról készült — nem ígérünk többet, mint amit az eszközök tudnak."
+      "title": "Diagnosztika: kódolás, adaptációk, szerviz",
+      "lead": "Kiolvassuk az autó összes vezérlőjét, bekapcsoljuk a gyárilag letiltott funkciókat, átállítjuk a gyári beállításokat, és elvégezzük a szervizműveleteket. Hogy az Ön típusán ebből pontosan mi érhető el, azt a kiolvasás után megmondjuk – nem minden funkció létezik minden autón."
     },
     "coding": {
-      "title": "Kódolás & rejtett funkciók",
-      "lead": "A gyári szoftverben rejlő, bekapcsolható funkciók elérése — One-Click Apps-szal vagy kézi kódolással.",
+      "title": "Kódolás & adaptációk",
+      "lead": "A gyári szoftverben benne lévő, de letiltott vagy másként beállított funkciók elérése – megbontás nélkül, a diagnosztikai csatlakozón keresztül.",
       "items": [
-        "One-Click Apps — kész, ellenőrzött kódolási műveletek",
-        "Kézi kódolás (long coding) — egyedi beállítások",
-        "Adaptációk beállítása"
+        "Rejtett funkciók bekapcsolása (pl. tükörbehajtás zárásra, műszerek végigfutása indításkor, digitális sebességkijelzés)",
+        "Adaptációk: gyári beállítások értékeinek módosítása (pl. világítás, komfortfunkciók, figyelmeztetések)",
+        "Egyedi kódolás vezérlőnként, a gyári állapot előzetes mentésével"
       ]
     },
     "service": {
       "title": "Szervizműveletek",
-      "lead": "A szervizbe kerülő autók mindennapi karbantartási műveletei, szoftveres rásegítéssel.",
+      "lead": "A rendszeres karbantartáshoz szükséges szoftveres lépések, amelyek nélkül egy csere után hibaüzenet maradna.",
       "items": [
-        "Szervizintervallum-reset",
-        "Fékbetét-csere / EPB műveletek",
-        "Service Reset — VAG és BMW modellek"
+        "Szervizintervallum nullázása olajcsere vagy átvizsgálás után",
+        "Elektromos kézifék szervizmódba állítása fékbetétcseréhez",
+        "Visszaállítás és alapbeállítás alkatrészcsere után, ahol a vezérlő ezt kéri"
       ]
     },
     "diagnostics": {
       "title": "Diagnosztika",
-      "lead": "OBD2-diagnosztika minden CAN-buszos autón, és haladó vezérolvasás a leggyakoribb márkáknál.",
+      "lead": "Nem csak a motorvezérlő: az autó összes elérhető vezérlőjét átnézzük.",
       "items": [
-        "OBD2-diagnosztika minden CAN-buszos autón",
-        "Haladó vezérolvasás: VAG",
-        "Haladó vezérolvasás: BMW/MINI, Toyota/Lexus",
-        "Haladó vezérolvasás: Ford US, Mercedes-Benz"
+        "Hibakód-kiolvasás és -törlés az összes vezérlőből",
+        "Élőadatok megjelenítése és rögzítése menet közben",
+        "Márkaspecifikus, mélyebb vezérlő-hozzáférés a legtöbb európai márkánál"
       ]
     },
     "maintenance": {
-      "title": "Karbantartás",
-      "lead": "Állapotfelmérés és emlékeztetők: ami a rendszeres karbantartáshoz kell.",
+      "title": "Állapotfelmérés",
+      "lead": "Mielőtt baj lenne: ellenőrzés vásárlás vagy műszaki vizsga előtt.",
       "items": [
-        "Egészségriport",
-        "Karbantartási emlékeztető",
-        "Emisszió-készültség ellenőrzés",
-        "Hibrid akkumulátor-ellenőrzés"
+        "Teljes hibatár-jelentés: minden vezérlő állapota egy listában",
+        "Műszaki vizsga előtti ellenőrzés: a kibocsátási rendszerek készenléti állapota",
+        "Hibrid akkumulátor állapotának ellenőrzése, a típus által támogatott esetekben"
       ]
     },
     "disclaimer": {
@@ -1027,8 +1025,8 @@
       },
       "nav": {
         "label": "Régi a térkép, vagy angol a menü",
-        "explain": "A gyári fejegységek (MMI, iDrive, Discover) térképe és firmware-e frissíthető, sok esetben a menü magyarítható.",
-        "action": "Kiolvassuk a fejegység verzióját, és megmondjuk, milyen frissítés és magyarítás érhető el hozzá."
+        "explain": "Renault Carminat TomTom, Renault/Dacia MediaNav és az SD-kártyás VW, Skoda, Seat navigációk hivatalos térképpel frissíthetők; ha a szoftver tartalmazza, a menü és a hang magyarra állítható.",
+        "action": "Kiolvassuk a fejegység verzióját, és megmondjuk, milyen frissítés és nyelvi beállítás érhető el hozzá."
       }
     },
     "sms": "SMS-t küldök ezzel a tünettel",
